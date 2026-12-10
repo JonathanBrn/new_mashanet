@@ -4,3 +4,10 @@
 # *.duckdb
 # *.duckdb.wal
 # db/files/*
+backend/.env
+venv_iis/
+venv_backend/
+__pycache__/
+*.duckdb
+*.duckdb.wal
+db/files/

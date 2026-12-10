@@ -10,7 +10,7 @@ _backend_dir = Path(__file__).resolve().parent.parent
 if str(_backend_dir) not in sys.path:
     sys.path.insert(0, str(_backend_dir))
 
-from src.config import DB_PATH
+from src.config import DB_PATH, IIS_MODE
 from threading import RLock
 from contextlib import contextmanager
 
@@ -25,7 +25,11 @@ def get_db_connection():
     No manual file creation or PRAGMA statements needed.
     """
     with LOCK:
-        Path(DB_PATH).parent.mkdir(parents=True, exist_ok=True)
+        if IIS_MODE:
+            if not DB_PATH.is_file():
+                raise FileNotFoundError("The configured DuckDB database is missing.")
+        else:
+            DB_PATH.parent.mkdir(parents=True, exist_ok=True)
         conn = duckdb.connect(str(DB_PATH))
         try:
             yield conn

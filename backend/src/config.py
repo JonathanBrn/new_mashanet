@@ -23,6 +23,9 @@ def load_env_file():
     if root_candidate is None:
         root_candidate = script_path.parents[2] if len(script_path.parents) >= 3 else Path.cwd()
 
+    if os.getenv('MASHANET_IIS') == '1':
+        return root_candidate
+
     # Load .env file from application root or backend directory
     env_paths = [
         root_candidate / 'backend' / '.env',
@@ -57,6 +60,7 @@ AD_SERVICE_USER = os.getenv('AD_SERVICE_USER', '').strip()
 AD_SERVICE_PASSWORD = os.getenv('AD_SERVICE_PASSWORD', '')
 AD_SEARCH_BASE = os.getenv('AD_SEARCH_BASE', '').strip()
 DEV_USERNAME = os.getenv('DEV_USERNAME', '').strip()
+IIS_MODE = os.getenv('MASHANET_IIS') == '1'
 
 # Screen configuration - maps view names to their data requirements
 SCREEN_MAP = {

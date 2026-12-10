@@ -2,8 +2,9 @@ from fastapi import APIRouter, HTTPException, Request
 from ldap3 import Server, Connection, SUBTREE, NTLM, Tls
 from ldap3.utils.conv import escape_filter_chars
 import ssl
-from src.config import AD_SERVER, AD_DOMAIN, AD_SERVICE_USER, AD_SERVICE_PASSWORD, AD_SEARCH_BASE, DEV_USERNAME, SCREEN_MAP
+from src.config import AD_SERVER, AD_DOMAIN, AD_SERVICE_USER, AD_SERVICE_PASSWORD, AD_SEARCH_BASE, DEV_USERNAME, IIS_MODE, SCREEN_MAP
 from src.db.database import get_db_connection
+from src.services import iis_identity
 
 router = APIRouter(prefix='/api/auth', tags=['Auth'])
 
@@ -18,6 +19,9 @@ def current_username(request: Request):
 
     Production should use IIS with Windows Authentication.
     """
+    if IIS_MODE:
+        return request.state.iis_account[1]
+
     # In development mode with DEV_USERNAME, trust all requests
     # This allows Docker frontend to communicate with backend
     if DEV_USERNAME:
@@ -100,7 +104,10 @@ def get_current_windows_user(request: Request):
     Returns username, full AD details (if AD is configured), and roles.
     """
     username = current_username(request)
-    details = {'username': username} if DEV_USERNAME else get_user_details_from_ad(username)
+    if IIS_MODE:
+        details = iis_identity.profile(request)
+    else:
+        details = {'username': username} if DEV_USERNAME else get_user_details_from_ad(username)
     if details is None:
         raise HTTPException(404, 'User not found in Active Directory')
     return {'username': username, 'details': details, 'roles': roles_for(username)}
@@ -126,7 +133,7 @@ def get_user_full_info(request: Request):
     """
     username = current_username(request)
     user_roles = roles_for(username)
-    ad_details = get_user_details_from_ad(username)
+    ad_details = iis_identity.profile(request) if IIS_MODE else get_user_details_from_ad(username)
     return {
         'username': username,
         'roles': user_roles,
@@ -144,6 +151,9 @@ def get_auth_diagnostic(request: Request):
     This endpoint provides detailed information about the authentication flow,
     identity resolution, and authorization status for debugging purposes.
     """
+    if IIS_MODE:
+        raise HTTPException(404, 'API endpoint not found')
+
     dev_mode = bool(DEV_USERNAME)
     raw_identity = None
     normalized_username = None
