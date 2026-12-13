@@ -1,0 +1,74 @@
+name: Compile Mashaanet offline UI
+on:
+  push:
+    branches: [iis-ui-build-ef6ffa8]
+    paths: ['.github/workflows/mashaanet-ui.yml']
+permissions:
+  contents: read
+jobs:
+  ui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ef6ffa840cf2590ccae4d6b590ad1e713444bcf8
+          persist-credentials: false
+          sparse-checkout: frontend
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Stage only UI sources and bundled assets
+        run: |
+          set -eu
+          mkdir ui-build
+          cp -r frontend/{src,public,index.html,vite.config.ts,tsconfig.json,package.json,package-lock.json} ui-build/
+          python3 - <<'PY'
+          import pathlib, re
+          p = pathlib.Path("ui-build")
+          for asset in (p/"public").rglob("*.zip"):
+              asset.unlink()
+          index = p/"index.html"
+          html = "\n".join(l for l in index.read_text().splitlines() if not any(k in l for k in ("fonts.googleapis.", "fonts.gstatic.com", "Google Fonts:")))
+          index.write_text(html.replace('<link rel="stylesheet" href="/css/reset.css" />','<link rel="stylesheet" href="/css/fonts.css" />\n    <link rel="stylesheet" href="/css/reset.css" />'))
+          modal = p/"src/components/modals/KamsharModal.jsx"
+          modal.write_text(re.sub(r'https://upload\.wikimedia\.org/[^"]+', '/img/hr-corps-logo.png',modal.read_text()))
+          PY
+      - name: Build locked production UI
+        working-directory: ui-build
+        env:
+          VITE_API_BASE_URL: /api
+        run: |
+          set -eu
+          npm ci --include=dev --no-fund --no-audit --ignore-scripts
+          npm run build
+      - name: Validate offline resources and write checksums
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib, re, shutil
+          root=Path('result/UI')
+          shutil.copytree('ui-build/dist',root)
+          html=(root/'index.html').read_text()
+          assert '/src/main.jsx' not in html and 'fonts.googleapis' not in html
+          assert re.search(r'/assets/[^"]+\.js',html)
+          for url in re.findall(r'(?:href|src)="(/[^"?#]+)',html):
+              assert (root/url[1:]).is_file(),url
+          lines=[]
+          for f in sorted(root.rglob('*')):
+              if not f.is_file(): continue
+              assert f.suffix not in {'.duckdb','.zip','.wal','.py','.map','.env','.ps1'}
+              assert not f.name.startswith('.')
+              if f.suffix == '.js':
+                  assert 'http://localhost:8000' not in f.read_text()
+              lines.append(hashlib.sha256(f.read_bytes()).hexdigest()+'  '+f.relative_to(root).as_posix())
+          Path('result/ui-hashes.txt').write_text('\n'.join(lines)+'\n')
+          print('Validated',len(lines),'files')
+          PY
+      - uses: actions/upload-artifact@v6
+        with:
+          name: Mashaanet-UI-ef6ffa8
+          path: result/
+          if-no-files-found: error
+          retention-days: 7
