@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>משא"נט - מרכז הידע והפלטפורמה המרכזית של חיל המשא"ן</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy-header: #08223A;
+      --navy-card: #0C3B60;
+      --blue-card: #125488;
+      --teal-card: #0D6E7A;
+      --mint-card: #A7E2D8;
+      --mint-text: #083B42;
+      
+      --bg-page: #EEF3F8;
+      --surface-white: #FFFFFF;
+      
+      --ink-dark: #0A1E32;
+      --ink-secondary: #475569;
+      --ink-muted: #64748B;
+      
+      --accent-cyan: #00A8E8;
+      --accent-gold: #D97706;
+      --accent-gold-light: #FEF3C7;
+      --alert-red: #EF4444;
+      --success-green: #10B981;
+      
+      --border-light: #E2E8F0;
+      --shadow-soft: 0 6px 20px -4px rgba(8, 34, 58, 0.08), 0 2px 6px -1px rgba(8, 34, 58, 0.04);
+      --shadow-hover: 0 14px 30px -6px rgba(8, 34, 58, 0.16);
+      
+      --radius-card: clamp(12px, 1vw, 18px);
+      --radius-sm: clamp(8px, 0.6vw, 12px);
+      --radius-pill: 9999px;
+      
+      --transition: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      font-family: 'Rubik', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--ink-dark);
+      width: 100%;
+      min-height: 100vh;
+      overflow-x: hidden;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      user-select: none;
+    }
+
+    /* ================= TOP NAVIGATION BAR ================= */
+    .top-navbar {
+      position: sticky;
+      top: 0;
+      height: clamp(50px, 6vh, 68px);
+      background: var(--navy-header);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 clamp(16px, 2vw, 36px);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+      z-index: 100;
+      flex-shrink: 0;
+    }
+
+    .nav-right-group {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 1.8vw, 32px);
+      height: 100%;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      padding-left: 12px;
+      border-left: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .brand-logo img {
+      width: clamp(30px, 2.2vw, 40px);
+      height: clamp(30px, 2.2vw, 40px);
+      object-fit: contain;
+    }
+
+    .brand-logo span {
+      font-size: clamp(1rem, 1.15vw, 1.4rem);
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      color: #FFFFFF;
+    }
+
+    .top-nav-links {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: clamp(4px, 0.6vw, 12px);
+      height: 100%;
+    }
+
+    .top-nav-item {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 0 clamp(10px, 0.9vw, 16px);
+      font-size: clamp(0.82rem, 0.92vw, 1.12rem);
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.8);
+      cursor: pointer;
+      position: relative;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .top-nav-item:hover {
+      color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .top-nav-item.active {
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    .top-nav-item.active::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      right: 10%;
+      left: 10%;
+      height: 3px;
+      background: var(--accent-cyan);
+      border-radius: 3px 3px 0 0;
+    }
+
+    .nav-left-group {
+      display: flex;
+      align-items: center;
+      gap: clamp(12px, 1.2vw, 20px);
+    }
+
+    .notif-bell {
+      position: relative;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      transition: var(--transition);
+    }
+
+    .notif-bell:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .notif-badge {
+      position: absolute;
+      top: -2px;
+      right: -2px;
+      background: var(--alert-red);
+      color: #FFFFFF;
+      font-size: 0.68rem;
+      font-weight: 700;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--navy-header);
+    }
+
+    .user-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 5px 12px 5px 8px;
+      border-radius: var(--radius-pill);
+      font-size: clamp(0.78rem, 0.85vw, 1rem);
+      cursor: pointer;
+    }
+
+    .user-avatar-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--accent-cyan);
+      color: var(--navy-header);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.75rem;
+    }
+
+    /* ================= HERO BANNER WITH SEARCH ================= */
+    .hero-banner {
+      position: relative;
+      height: clamp(110px, 14vh, 160px);
+      background: 
+        linear-gradient(90deg, rgba(8, 34, 58, 0.78) 0%, rgba(12, 59, 96, 0.45) 50%, rgba(8, 34, 58, 0.82) 100%),
+        url('https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=1800&q=80') center 38% / cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      overflow: visible;
+      z-index: 30;
+    }
+
+    .hero-geometric-overlay {
+      position: absolute;
+      right: clamp(20px, 3vw, 60px);
+      top: 50%;
+      transform: translateY(-50%);
+      width: clamp(85px, 7.5vw, 130px);
+      height: clamp(85px, 7.5vw, 130px);
+      opacity: 0.85;
+      pointer-events: none;
+    }
+
+    .hero-search-container {
+      width: clamp(380px, 44vw, 720px);
+      position: relative;
+      z-index: 35;
+    }
+
+    .hero-search-bar {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-radius: var(--radius-pill);
+      padding: clamp(8px, 1vh, 13px) clamp(18px, 1.5vw, 26px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+      border: 2px solid transparent;
+      transition: var(--transition);
+    }
+
+    .hero-search-bar:focus-within {
+      border-color: var(--accent-cyan);
+      background: #FFFFFF;
+      transform: scale(1.01);
+    }
+
+    .hero-search-bar input {
+      flex: 1;
+      border: none;
+      outline: none;
+      background: transparent;
+      font-family: inherit;
+      font-size: clamp(0.88rem, 1vw, 1.18rem);
+      color: var(--ink-dark);
+      text-align: right;
+    }
+
+    .hero-search-bar input::placeholder {
+      color: #64748B;
+    }
+
+    .search-icon-btn {
+      background: none;
+      border: none;
+      color: var(--navy-card);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px;
+    }
+
+    .search-dropdown {
+      position: absolute;
+      top: calc(100% + 8px);
+      right: 0;
+      left: 0;
+      background: #FFFFFF;
+      border-radius: 16px;
+      box-shadow: var(--shadow-hover);
+      border: 1px solid var(--border-light);
+      padding: 8px;
+      display: none;
+      z-index: 60;
+      max-height: 220px;
+      overflow-y: auto;
+    }
+
+    .search-dropdown.open {
+      display: block;
+    }
+
+    .search-result-row {
+      padding: 9px 14px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: clamp(0.8rem, 0.9vw, 1.05rem);
+      cursor: pointer;
+    }
+
+    .search-result-row:hover {
+      background: #F1F5F9;
+    }
+
+    /* ================= MAIN WORKSPACE AREA ================= */
+    .workspace {
+      flex: 1;
+      width: 100%;
+      padding: clamp(14px, 1.6vh, 22px) clamp(16px, 2vw, 36px) 28px;
+      position: relative;
+    }
+
+    .view-screen {
+      display: none;
+      width: 100%;
+      animation: fadeScreen 0.25s ease;
+    }
+
+    .view-screen.active {
+      display: block;
+    }
+
+    @keyframes fadeScreen {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ================= HOME GRID ================= */
+    .home-grid {
+      width: 100%;
+      display: grid;
+      grid-template-columns: clamp(250px, 19.5vw, 340px) 1fr;
+      gap: clamp(14px, 1.4vw, 24px);
+      align-items: stretch;
+    }
+
+    /* עמודה ימנית: מבזקים ועדכונים + באנר "יחד לאורך כל הדרך" */
+    .right-updates-column {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(12px, 1.5vh, 18px);
+      margin-top: calc(-1 * clamp(20px, 3vh, 38px));
+      z-index: 32;
+    }
+
+    .updates-panel {
+      flex: 1;
+      background: var(--surface-white);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-soft);
+      padding: clamp(14px, 1.8vh, 22px) clamp(12px, 1.1vw, 18px);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .updates-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding-bottom: clamp(10px, 1.2vh, 14px);
+      border-bottom: 1px solid var(--border-light);
+      font-size: clamp(0.92rem, 1.02vw, 1.25rem);
+      font-weight: 700;
+      color: var(--navy-header);
+    }
+
+    .updates-list {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .update-card {
+      background: #F8FAFC;
+      border: 1px solid #EEF2F6;
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .update-card:hover {
+      background: #FFFFFF;
+      border-color: var(--accent-cyan);
+      box-shadow: 0 4px 12px rgba(8, 34, 58, 0.08);
+      transform: translateX(-3px);
+    }
+
+    .update-icon-box {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: #E2E8F0;
+      color: var(--navy-card);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .update-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .update-meta {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      margin-bottom: 2px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .update-content h4 {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--ink-dark);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .update-content p {
+      font-size: 0.75rem;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .update-arrow {
+      color: var(--ink-muted);
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    /* באנר ימני תחתון: "יחד לאורך כל הדרך" */
+    .slogan-banner {
+      height: 96px;
+      border-radius: var(--radius-card);
+      background: 
+        linear-gradient(90deg, rgba(8, 34, 58, 0.92) 0%, rgba(12, 59, 96, 0.55) 65%, rgba(12, 59, 96, 0.3) 100%),
+        url('https://images.unsplash.com/photo-1579912437766-7896df6d3cd3?auto=format&fit=crop&w=600&q=80') center / cover no-repeat;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      color: #FFFFFF;
+      position: relative;
+      overflow: hidden;
+      flex-shrink: 0;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .slogan-banner:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .slogan-banner img {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+      filter: drop-shadow(0 4px 8px rgba(0,0,0,0.4));
+    }
+
+    .slogan-text {
+      text-align: left;
+      font-size: clamp(1.05rem, 1.25vw, 1.45rem);
+      font-weight: 700;
+      line-height: 1.15;
+    }
+
+    /* ================= LEFT MAIN CONTENT COLUMN ================= */
+    .left-main-column {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(12px, 1.5vh, 18px);
+      min-width: 0;
+    }
+
+    /* ================= רכיב חדש ורשמי בראש המסך: דבר קמש"ר ורח"ט הנפגעים ================= */
+    .kamshar-top-official-card {
+      background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 65%, #F0F7FF 100%);
+      border: 1px solid #DCE7F3;
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-soft);
+      padding: clamp(12px, 1.5vh, 18px) clamp(16px, 1.6vw, 26px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: clamp(16px, 1.8vw, 28px);
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .kamshar-top-official-card:hover {
+      box-shadow: var(--shadow-hover);
+      border-color: #B9D5F2;
+      transform: translateY(-2px);
+    }
+
+    /* פס עיטור זהב-כחול ממלכתי דקיק בחלק העליון של הכרטיס (ללא שום פס שחור בצד!) */
+    .kamshar-top-official-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      left: 0;
+      height: 3.5px;
+      background: linear-gradient(90deg, var(--navy-header) 0%, var(--blue-card) 55%, #F59E0B 100%);
+    }
+
+    /* סימן מרכאות דקורטיבי עדין ברקע */
+    .kamshar-watermark-quote {
+      position: absolute;
+      left: 165px;
+      top: -12px;
+      font-size: 6.5rem;
+      font-family: Georgia, serif;
+      color: rgba(18, 84, 136, 0.05);
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .kamshar-right-section {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 1.4vw, 22px);
+      flex: 1;
+      min-width: 0;
+    }
+
+    /* Placeholder רשמי ומכובד לתמונת קמש"ר ורח"ט הנפגעים */
+    .commander-photo-placeholder {
+      position: relative;
+      width: clamp(64px, 4.8vw, 80px);
+      height: clamp(64px, 4.8vw, 80px);
+      border-radius: 16px;
+      background: linear-gradient(145deg, #123E66 0%, #08223A 100%);
+      border: 2px solid #E2E8F0;
+      box-shadow: 0 8px 18px -4px rgba(8, 34, 58, 0.22);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    /* מסגרת פנימית עדינה סביב הפלייסהולדר */
+    .commander-photo-placeholder::after {
+      content: '';
+      position: absolute;
+      inset: 3px;
+      border-radius: 12px;
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      pointer-events: none;
+    }
+
+    .commander-silhouette-svg {
+      width: 78%;
+      height: 78%;
+      fill: rgba(255, 255, 255, 0.85);
+      margin-bottom: -2px;
+    }
+
+    .commander-placeholder-tag {
+      position: absolute;
+      bottom: 4px;
+      right: 4px;
+      left: 4px;
+      background: rgba(8, 34, 58, 0.86);
+      color: #FDE68A;
+      font-size: 0.58rem;
+      font-weight: 600;
+      text-align: center;
+      padding: 2px 0;
+      border-radius: 6px;
+      letter-spacing: 0.2px;
+    }
+
+    .commander-emblem-pin {
+      position: absolute;
+      top: 5px;
+      right: 5px;
+      width: 18px;
+      height: 18px;
+      object-fit: contain;
+      filter: drop-shadow(0 1px 3px rgba(0,0,0,0.5));
+      z-index: 2;
+    }
+
+    .kamshar-content-col {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .kamshar-title-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .kamshar-official-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #FEF3C7;
+      color: #92400E;
+      border: 1px solid rgba(217, 119, 6, 0.3);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: var(--radius-pill);
+    }
+
+    .kamshar-title-row h3 {
+      font-size: clamp(1rem, 1.15vw, 1.32rem);
+      font-weight: 700;
+      color: var(--navy-header);
+      letter-spacing: -0.2px;
+    }
+
+    .kamshar-subtitle {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--blue-card);
+    }
+
+    .kamshar-message-excerpt {
+      font-size: clamp(0.8rem, 0.9vw, 1.02rem);
+      color: var(--ink-secondary);
+      line-height: 1.45;
+      margin-top: 2px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .kamshar-action-btn {
+      background: #EFF6FF;
+      color: var(--navy-card);
+      border: 1px solid #BFDBFE;
+      border-radius: var(--radius-pill);
+      padding: 9px 18px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: var(--transition);
+      flex-shrink: 0;
+      z-index: 2;
+    }
+
+    .kamshar-top-official-card:hover .kamshar-action-btn {
+      background: var(--navy-card);
+      color: #FFFFFF;
+      border-color: var(--navy-card);
+    }
+
+    /* שורה 2: 6 כרטיסי הליבה עם תמונה עליונה ואייקון חוצה */
+    .feature-cards-row {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: clamp(8px, 0.9vw, 16px);
+    }
+
+    .mockup-card {
+      height: clamp(195px, 24vh, 240px);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      transition: var(--transition);
+      position: relative;
+      background: var(--navy-card);
+      color: #FFFFFF;
+    }
+
+    .mockup-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .mockup-card.theme-teal { background: var(--teal-card); }
+    .mockup-card.theme-mint { background: var(--mint-card); color: var(--mint-text); }
+    .mockup-card.theme-blue { background: var(--blue-card); }
+
+    .card-top-img {
+      height: 40%;
+      width: 100%;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+
+    .card-top-img::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.35));
+    }
+
+    .card-Floating-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: inherit;
+      border: 2.5px solid #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: -21px auto 0;
+      position: relative;
+      z-index: 5;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .mockup-card.theme-mint .card-Floating-icon {
+      background: #10B981;
+      color: #FFFFFF;
+    }
+
+    .card-body {
+      flex: 1;
+      padding: 8px 10px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+    }
+
+    .card-body h3 {
+      font-size: clamp(0.86rem, 0.98vw, 1.16rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-top: 2px;
+    }
+
+    .card-body p {
+      font-size: clamp(0.68rem, 0.76vw, 0.9rem);
+      opacity: 0.9;
+      line-height: 1.3;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-arrow-btn {
+      align-self: flex-end;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      transition: var(--transition);
+    }
+
+    .mockup-card:hover .card-arrow-btn {
+      background: var(--accent-gold);
+      color: #FFFFFF;
+    }
+
+    .mockup-card.theme-mint .card-arrow-btn {
+      background: rgba(8, 59, 66, 0.15);
+    }
+
+    .card-alert-pill {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: var(--alert-red);
+      color: #FFFFFF;
+      font-size: 0.65rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: var(--radius-pill);
+      z-index: 6;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+
+    /* שורה 3: הרוח המשא"נית ברוחב מלא ונקי */
+    .white-widget {
+      background: var(--surface-white);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-soft);
+      padding: 14px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .widget-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .widget-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: clamp(0.9rem, 1vw, 1.18rem);
+      font-weight: 700;
+      color: var(--navy-header);
+    }
+
+    .widget-link {
+      font-size: 0.8rem;
+      color: var(--blue-card);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .widget-link:hover {
+      text-decoration: underline;
+    }
+
+    .spirit-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      height: clamp(110px, 14vh, 145px);
+    }
+
+    .spirit-item {
+      border-radius: var(--radius-sm);
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      padding: 10px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .spirit-item:hover {
+      transform: scale(1.02);
+    }
+
+    .spirit-item::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(8, 34, 58, 0.88) 0%, rgba(8, 34, 58, 0.1) 65%);
+    }
+
+    .spirit-item span {
+      position: relative;
+      z-index: 2;
+      color: #FFFFFF;
+      font-size: 0.8rem;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    /* שורה 4: קישורים מהירים בתחתית */
+    .quick-links-bar {
+      background: var(--surface-white);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-soft);
+      padding: 12px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .quick-links-row {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      gap: 10px;
+    }
+
+    .q-link-box {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: var(--radius-sm);
+      padding: 10px 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: var(--transition);
+      text-align: center;
+    }
+
+    .q-link-box:hover {
+      background: var(--navy-card);
+      color: #FFFFFF;
+      border-color: var(--navy-card);
+      transform: translateY(-2px);
+    }
+
+    .q-link-box svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--navy-card);
+      stroke-width: 1.8;
+      fill: none;
+    }
+
+    .q-link-box:hover svg {
+      stroke: #FFFFFF;
+    }
+
+    .q-link-box span {
+      font-size: 0.75rem;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+    }
+
+    /* ================= INNER VIEWS ================= */
+    .inner-page {
+      width: 100%;
+      min-height: 60vh;
+      background: var(--surface-white);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-soft);
+      padding: 22px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .inner-page-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-light);
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .inner-page-header h2 {
+      font-size: 1.45rem;
+      color: var(--navy-header);
+    }
+
+    .inner-page-header p {
+      font-size: 0.92rem;
+      color: var(--ink-secondary);
+    }
+
+    .btn-action {
+      background: var(--navy-card);
+      color: #FFFFFF;
+      border: none;
+      border-radius: var(--radius-pill);
+      padding: 9px 20px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-action:hover {
+      background: var(--blue-card);
+    }
+
+    .btn-filter {
+      background: #F1F5F9;
+      color: var(--ink-dark);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-pill);
+      padding: 6px 14px;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .btn-filter.active, .btn-filter:hover {
+      background: var(--navy-header);
+      color: #FFFFFF;
+    }
+
+    .inner-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .content-item-card {
+      background: #F8FAFC;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .content-item-card:hover {
+      background: #FFFFFF;
+      border-color: var(--accent-cyan);
+      box-shadow: var(--shadow-soft);
+      transform: translateY(-3px);
+    }
+
+    .tag-pill {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      background: #E0F2FE;
+      color: var(--blue-card);
+    }
+
+    /* Modals */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 34, 58, 0.55);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 200;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background: #FFFFFF;
+      width: min(540px, 92vw);
+      border-radius: var(--radius-card);
+      padding: 26px;
+      box-shadow: 0 24px 48px rgba(0,0,0,0.25);
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: var(--navy-header);
+    }
+
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 8px;
+      border: 1px solid #CBD5E1;
+      font-family: inherit;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= TOP NAVBAR ================= -->
+  <nav class="top-navbar">
+    <div class="nav-right-group">
+      <div class="brand-logo" onclick="switchView('home')">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Tag-shalishut-new.png/120px-Tag-shalishut-new.png" alt="תג חיל המשא״ן">
+        <span>משא"נט</span>
+      </div>
+
+      <ul class="top-nav-links">
+        <li class="top-nav-item active" data-view="home" onclick="switchView('home')">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z"/></svg>
+          <span>דף הבית</span>
+        </li>
+        <li class="top-nav-item" data-view="torah" onclick="switchView('torah')"><span>תורה חילית</span></li>
+        <li class="top-nav-item" data-view="asmachta" onclick="switchView('asmachta')"><span>אסמכתאות</span></li>
+        <li class="top-nav-item" data-view="bikoret" onclick="switchView('bikoret')"><span>ביקורת</span></li>
+        <li class="top-nav-item" data-view="koad" onclick="switchView('koad')"><span>כוח אדם</span></li>
+        <li class="top-nav-item" data-view="tachkirim" onclick="switchView('tachkirim')"><span>תחקירים ולמידה</span></li>
+      </ul>
+    </div>
+
+    <div class="nav-left-group">
+      <div class="notif-bell" onclick="switchView('asmachta')" title="אסמכתאות ועדכונים פעילים">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+        </svg>
+        <span class="notif-badge" id="topBellCount">4</span>
+      </div>
+
+      <div class="user-pill" onclick="showInfoModal(0)">
+        <div class="user-avatar-icon">א</div>
+        <span>שלום אוריין</span>
+        <span style="font-size:0.7rem; opacity:0.7;">▼</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO BANNER WITH SMART SEARCH ================= -->
+  <section class="hero-banner">
+    <svg class="hero-geometric-overlay" viewBox="0 0 120 120" fill="none">
+      <polygon points="60,8 112,38 112,92 60,114 8,92 8,38" fill="rgba(0, 168, 232, 0.22)" stroke="rgba(255,255,255,0.45)" stroke-width="2"/>
+      <polygon points="60,22 98,44 98,84 60,102 22,84 22,44" fill="rgba(167, 226, 216, 0.25)" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"/>
+    </svg>
+
+    <div class="hero-search-container">
+      <div class="hero-search-bar">
+        <button class="search-icon-btn" title="סינון מתקדם" onclick="switchView('torah')">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/>
+            <line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/>
+            <line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/>
+          </svg>
+        </button>
+        <input type="text" id="heroSearchInput" placeholder="חפש במסמכים, תורת המשא״ן, פקודות כ״א, אסמכתאות ועוד..." oninput="handleSearch(this.value)">
+        <button class="search-icon-btn" onclick="handleSearch(document.getElementById('heroSearchInput').value)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+      </div>
+      <div class="search-dropdown" id="searchDropdown"></div>
+    </div>
+  </section>
+
+  <!-- ================= MAIN WORKSPACE ================= -->
+  <main class="workspace">
+
+    <!-- 1. דף הבית -->
+    <section id="view-home" class="view-screen active">
+      <div class="home-grid">
+
+        <!-- עמודה ימנית: מבזקים ועדכונים + באנר תחתון -->
+        <aside class="right-updates-column">
+          <div class="updates-panel">
+            <div class="updates-header">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="var(--navy-header)">
+                <path d="M18 8A6

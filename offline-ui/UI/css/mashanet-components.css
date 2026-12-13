@@ -1,0 +1,1119 @@
+/* Combined authentic Mashanet component styles */
+
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 800px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-icon svg){width: 24px;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+
+body.page-id-4136, body.parent-pageid-4136{
+  --mn-navy:#1b2557; --mn-deep:#0f1c3c; --mn-ink:#1c2647; --mn-mute:#5a6488;
+  --mn-gold:#c9a24a; --mn-gold-l:#e2c27a; --mn-gold-d:#b8902f;
+  --mn-line:rgba(27,37,87,.08); --mn-paper:#fbfaf6;
+  --mn-lift:0 22px 44px -30px rgba(15,28,60,.55);
+}
+body.page-id-4136, body.parent-pageid-4136,
+body.page-id-4136 .elementor-location-footer, body.parent-pageid-4136 .elementor-location-footer,
+body.page-id-4136 .skip-link, body.parent-pageid-4136 .skip-link{
+  font-family:'Assistant',sans-serif;
+}
+body.page-id-4136 :is(input,select,textarea,button,option),
+body.parent-pageid-4136 :is(input,select,textarea,button,option){ font-family:inherit; }
+body.parent-pageid-4136 input[type=date]{ font-family:'Assistant',sans-serif; font-weight:700; color:var(--mn-navy); }
+body.parent-pageid-4136 input[type=date]::-webkit-calendar-picker-indicator{ opacity:.45; cursor:pointer; }
+body.parent-pageid-4136 input[type=date]::-webkit-datetime-edit{ font-family:'Assistant',sans-serif; }
+body.parent-pageid-4136 :is(.pk-lib,.pk-folders,.tk-lessons-s,.as-note-s),
+body.parent-pageid-4136 .e-con.e-parent:has(.hlt){
+  background-color:var(--mn-paper);
+  background-image:
+    radial-gradient(1100px 460px at 100% 0, rgba(226,194,122,.13), transparent 60%),
+    radial-gradient(800px 380px at 0 100%, rgba(27,37,87,.05), transparent 65%),
+    radial-gradient(rgba(27,37,87,.07) 1px, transparent 1.4px);
+  background-size:auto,auto,22px 22px;
+  position:relative;
+}
+body.parent-pageid-4136 :is(.pk-lib,.pk-folders,.tk-lessons-s,.as-note-s)::before{
+  content:""; position:absolute; top:0; right:50%; transform:translateX(50%);
+  width:min(1140px,calc(100% - 48px)); height:1px;
+  background:linear-gradient(90deg,transparent,rgba(201,162,74,.55),transparent);
+}
+body.parent-pageid-4136 :is(.pk-shead,.tk-lh) .pk-h2::after{
+  content:""; display:block; width:72px; height:3px; margin-top:14px; border-radius:3px;
+  background:linear-gradient(90deg,var(--mn-gold-l),var(--mn-gold-d));
+}
+body.parent-pageid-4136 .pk-eb{ letter-spacing:.14em; }
+body.parent-pageid-4136 .pk-list .pk-it{
+  background:#fff; border:1px solid var(--mn-line); border-radius:18px;
+  margin:0 0 12px; box-shadow:0 14px 28px -26px rgba(27,37,87,.45);
+}
+body.parent-pageid-4136 .pk-list .pk-it > .pk-ih{ padding-inline:18px; }
+body.parent-pageid-4136 :is(.pk-list .pk-it,.tk-it,.as-it){
+  position:relative; overflow:hidden;
+  transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+body.parent-pageid-4136 :is(.pk-list .pk-it,.tk-it,.as-it)::before{
+  content:""; position:absolute; top:14px; bottom:14px; right:0; width:3px; border-radius:3px 0 0 3px;
+  background:linear-gradient(180deg,var(--mn-gold-l),var(--mn-gold-d));
+  transform:scaleY(0); transform-origin:50% 50%; transition:transform .3s ease; pointer-events:none;
+}
+body.parent-pageid-4136 :is(.pk-list .pk-it,.tk-it,.as-it):hover{
+  transform:translateY(-2px); border-color:rgba(201,162,74,.35); box-shadow:var(--mn-lift);
+}
+body.parent-pageid-4136 :is(.pk-list .pk-it,.tk-it,.as-it):hover::before{ transform:scaleY(1); }
+body.parent-pageid-4136 :is(.pk-f,.mk-card,.tk-ls){
+  transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+body.parent-pageid-4136 :is(.pk-f,.mk-card,.tk-ls):hover{
+  transform:translateY(-3px); box-shadow:var(--mn-lift); border-color:rgba(201,162,74,.35);
+}
+body.parent-pageid-4136 .pk-filters{
+  background:rgba(255,255,255,.92);
+  border:1px solid rgba(201,162,74,.28);
+  box-shadow:0 18px 40px -32px rgba(15,28,60,.55);
+  backdrop-filter:blur(6px);
+}
+body.parent-pageid-4136 .pk-filters :is(select,input){ color:var(--mn-navy); }
+body.parent-pageid-4136 .pk-bar:not(.stuck){ background:transparent; }
+body.parent-pageid-4136 .pk-bar.stuck{ background:rgba(251,250,246,.94); box-shadow:0 1px 0 rgba(201,162,74,.35), 0 14px 30px -26px rgba(15,28,60,.5); backdrop-filter:blur(8px); }
+body.parent-pageid-4136 .tk-ls{ background:#fff; border-color:var(--mn-line); box-shadow:0 14px 28px -26px rgba(27,37,87,.45); }
+body.parent-pageid-4136 .tk-ls-f{ flex-wrap:wrap; row-gap:8px; }
+body.parent-pageid-4136 .tk-ls-f > *{ white-space:nowrap; }
+body.parent-pageid-4136 :is(.tk-ef,.pk-cats button,.pk-types button){ white-space:nowrap; }
+body.parent-pageid-4136 .hlt-sheet{
+  background:
+    radial-gradient(600px 260px at 50% 0, rgba(226,194,122,.10), transparent 70%),
+    linear-gradient(180deg,#fff,#fdfcf8);
+  outline:1px solid rgba(201,162,74,.28); outline-offset:-14px;
+  box-shadow:0 1px 0 #dce2ee, 0 40px 80px -48px rgba(15,28,60,.55);
+}
+body.parent-pageid-4136 .hlt-sheet::after{
+  content:""; display:block; width:120px; height:1px; margin:28px auto 0;
+  background:linear-gradient(90deg,transparent,var(--mn-gold),transparent);
+}
+@media (prefers-reduced-motion:reduce){
+  body.parent-pageid-4136 :is(.pk-list .pk-it,.tk-it,.as-it,.pk-f,.mk-card,.tk-ls),
+  body.parent-pageid-4136 :is(.pk-list .pk-it,.tk-it,.as-it)::before{ transition:none; }
+  body.parent-pageid-4136 :is(.pk-list .pk-it,.tk-it,.as-it,.pk-f,.mk-card,.tk-ls):hover{ transform:none; }
+}
+@media (max-width:600px){
+  body.parent-pageid-4136 .pk-list .pk-it > .pk-ih{ padding-inline:14px; }
+  body.parent-pageid-4136 .hlt-sheet{ outline-offset:-8px; }
+}
+body.parent-pageid-4136 .hrc-sign{
+  position:relative; margin-right:140px; margin-top:22px; margin-bottom:26px;
+  min-height:116px; align-content:center; padding-right:20px;
+}
+body.parent-pageid-4136 .hrc-sign::before{
+  content:""; position:absolute; top:50%; right:-140px; transform:translateY(-50%);
+  width:116px; height:116px; border-radius:50%;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e2c27a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='8.2' r='3.6'/%3E%3Cpath d='M4.8 19.6c1.2-3.6 4-5.4 7.2-5.4s6 1.8 7.2 5.4'/%3E%3C/svg%3E") center/46% no-repeat, radial-gradient(circle at 35% 30%, #24316b, #0f1c3c 70%);
+  box-shadow:0 0 0 3px #c9a24a, 0 0 0 9px rgba(201,162,74,.14), 0 22px 40px -16px rgba(0,0,0,.75);
+}
+@media (max-width:600px){
+  body.parent-pageid-4136 .hrc-sign{ margin-right:104px; min-height:84px; padding-right:14px; }
+  body.parent-pageid-4136 .hrc-sign::before{ right:-104px; width:84px; height:84px; }
+}
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) > :not(.post-password-form):not(script):not(style):not(link):not(#wpadminbar){ display:none !important; }
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form){
+  min-height:100vh; margin:0; display:flex; align-items:center; justify-content:center;
+  background:#0f1c3c radial-gradient(1000px 520px at 50% 0, rgba(226,194,122,.14), transparent 60%) fixed;
+}
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form{
+  position:relative; box-sizing:border-box; width:min(440px,calc(100% - 32px)); margin:6vh auto;
+  padding:92px 40px 38px; text-align:center; direction:rtl; font-family:'Assistant',sans-serif;
+  background:linear-gradient(180deg,#fff,#fdfcf8); border-radius:22px; border-top:4px solid #c9a24a;
+  outline:1px solid rgba(201,162,74,.28); outline-offset:-12px; box-shadow:0 40px 90px -40px rgba(0,0,0,.8);
+}
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form::before{
+  content:"משא״נט"; position:absolute; top:34px; right:0; left:0;
+  font:900 40px/1 'Frank Ruhl Libre',serif; color:#1b2557;
+}
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form p{ margin:0; }
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form p:empty{ display:none; }
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form p:not(:has(input)):not(:empty){ display:block !important; font-size:0 !important; line-height:0; margin:0 0 24px; }
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form p:not(:has(input)):not(:empty)::before{
+  content:"מרכז הידע של חיל המשא״ן"; display:block; line-height:1.4;
+  font-size:13px; font-weight:700; letter-spacing:.12em; color:#b8902f; margin-bottom:12px;
+}
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form p:not(:has(input)):not(:empty)::after{
+  content:"הקלידו את הסיסמה שקיבלתם כדי להיכנס"; display:block; line-height:1.5;
+  font-size:16px; font-weight:600; color:#5a6488;
+}
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form p:has(input){ display:flex !important; flex-direction:column; gap:12px; font-size:0; }
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form label{ display:block !important; width:100%; font-size:0 !important; margin:0; }
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form input[type=password]{
+  box-sizing:border-box; display:block; width:100% !important; height:52px; margin:0; padding:0 20px;
+  font:700 17px 'Assistant',sans-serif; color:#1b2557; text-align:center;
+  background:#fff; border:1px solid #e3e6f0; border-radius:999px; outline:none; transition:border-color .2s, box-shadow .2s;
+}
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form input[type=password]::placeholder{ color:#9aa0b8; font-weight:600; }
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form input[type=password]:focus{ border-color:#c9a24a; box-shadow:0 0 0 4px rgba(201,162,74,.18); }
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form input[type=submit]{
+  display:block; width:100% !important; height:52px; margin:0; cursor:pointer;
+  font:800 17px 'Assistant',sans-serif; color:#0f1c3c; border:0; border-radius:999px;
+  background:linear-gradient(180deg,#e2c27a,#c9a24a); box-shadow:0 14px 26px -16px rgba(184,144,47,.9);
+}
+body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form input[type=submit]:hover{ filter:brightness(1.05); }
+@media (max-width:480px){ body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form{ padding:84px 24px 30px; } body:is(.page-id-4136,.parent-pageid-4136):has(> .post-password-form) .post-password-form::before{ font-size:34px; } }
+
+.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+
+::-webkit-scrollbar{
+width: 0.9vw;
+background: #FFEFDA;
+}
+::-webkit-scrollbar-thumb{
+background: -webkit-linear-gradient(transparent,#C19B6A);
+background: linear-gradient(transparent,#C19B6A);
+border-radius: 20px;
+}
+::-webkit-scrollbar-thumb:hover{
+background: -webkit-linear-gradient(#8B8CF7,transparent);
+background: linear-gradient(#8B8CF7,transparent);
+}
+.elementor-text-editor p:last-of-type {
+    margin: 0;
+}
+
+.hrc-wm{position:absolute;inset:0;overflow:visible;pointer-events:none}.hrc-wm img{position:absolute;right:-9%;top:2%;height:112%;width:auto;opacity:.06;animation:hrcWm 28s ease-in-out infinite alternate}@keyframes hrcWm{to{transform:translate(-3%,-2%) rotate(-2.5deg)}}@media(max-width:1024px){.hrc-wm{display:none}}
+
+.hrc-hl{height:3px;width:0;background:linear-gradient(270deg,#B8902F,rgba(184,144,47,0));box-shadow:0 0 14px rgba(201,162,74,.45);animation:hrcHl 1.6s 1s cubic-bezier(.6,0,.2,1) forwards;margin:6px 0}@keyframes hrcHl{to{width:min(380px,80vw)}}@media(max-width:1024px){.hrc-hl{margin:6px auto;background:linear-gradient(90deg,rgba(184,144,47,0),#B8902F 50%,rgba(184,144,47,0))}}
+
+.hrc-stage{perspective:900px;display:grid;place-items:center;padding:110px 0}.hrc-hero-logo{--rx:0deg;--ry:0deg;position:relative;width:420px;height:420px;display:grid;place-items:center;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .6s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}.hrc-glow{position:absolute;inset:-60px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,224,160,.95),rgba(255,224,160,.4) 50%,rgba(255,224,160,0) 100%);animation:hrcPulse 5s ease-in-out infinite}.hrc-ring{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.hrc-ring circle{fill:none;stroke:#C9A24A;transform-box:fill-box;transform-origin:center}.hrc-ring .r1{stroke-width:1.4;stroke-dasharray:654;stroke-dashoffset:654;transform:rotate(-90deg);animation:hrcDraw 2.4s .5s cubic-bezier(.6,0,.2,1) forwards}.hrc-ring .r2{stroke-width:1.1;stroke-dasharray:2 7;opacity:0;animation:hrcFade 1.2s 2.4s forwards,hrcSpin 90s linear infinite}.hrc-orbit{position:absolute;border-radius:50%;border:1px solid rgba(27,37,87,.10);opacity:0;animation:hrcFade 1.5s 2s forwards,hrcSpin var(--t) linear infinite var(--dir)}.hrc-orbit i{position:absolute;border-radius:50%;width:var(--s);height:var(--s);left:50%;top:calc(var(--s) / -2);margin-left:calc(var(--s) / -2);box-shadow:0 0 12px rgba(0,0,0,.08)}.o1{inset:-10%;--t:28s;--dir:normal}.o1 i{--s:14px;background:#2A6E9C}.o1 i:nth-child(2){top:auto;bottom:calc(var(--s) / -2);--s:9px;background:#C9A24A}.o2{inset:-22%;--t:44s;--dir:reverse;border-style:dashed;border-color:rgba(201,162,74,.28)}.o2 i{--s:18px;background:#1B2557}.o3{inset:-34%;--t:70s;--dir:normal;border-color:rgba(27,37,87,.06)}.o3 i{--s:8px;background:#5BB4E0}.o3 i:nth-child(2){left:0;top:50%;background:#C9A24A}.o3 i:nth-child(3){left:100%;top:50%;--s:11px;background:#DCE2EE;box-shadow:0 0 0 1px rgba(27,37,87,.15)}.hrc-mark{position:relative;height:300px;aspect-ratio:620/900;animation:hrcIn 1.6s .2s cubic-bezier(.2,.7,.2,1) both,hrcFloat 7s 1.8s ease-in-out infinite;filter:drop-shadow(0 24px 30px rgba(27,37,87,.22));transform:translateZ(40px)}.hrc-mark img{width:100%;height:100%;display:block}.hrc-shine{position:absolute;inset:0;-webkit-mask:url(/img/hr-corps-logo.png) center/contain no-repeat;mask:url(/img/hr-corps-logo.png) center/contain no-repeat;background:linear-gradient(115deg,rgba(255,255,255,0) 40%,rgba(255,240,205,.9) 50%,rgba(255,255,255,0) 60%);background-size:300% 100%;background-position:150% 0;animation:hrcShine 6s 2.6s ease-in-out infinite}@keyframes hrcIn{from{opacity:0;transform:scale(.75) translateY(20px);filter:blur(12px)}to{opacity:1;transform:translateZ(40px);filter:drop-shadow(0 24px 30px rgba(27,37,87,.22))}}@keyframes hrcFloat{0%,100%{translate:0 0}50%{translate:0 -12px}}@keyframes hrcDraw{to{stroke-dashoffset:0}}@keyframes hrcFade{to{opacity:1}}@keyframes hrcSpin{to{rotate:360deg}}@keyframes hrcPulse{0%,100%{opacity:.6;transform:scale(.94)}50%{opacity:1;transform:scale(1.05)}}@keyframes hrcShine{0%,50%{background-position:150% 0}78%,100%{background-position:-50% 0}}@media(max-width:1024px){.hrc-hero-logo{width:300px;height:300px}.hrc-mark{height:215px}}@media(max-width:1024px){.hrc-stage{padding:80px 0 40px}}@media(max-width:767px){.hrc-stage{padding:60px 0 20px}.hrc-hero-logo{width:210px;height:210px}.hrc-mark{height:150px}.o3{display:none}}@media(prefers-reduced-motion:reduce){.hrc-stage *{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
+
+.hrc-line{height:2px;width:0;max-width:80%;background:linear-gradient(90deg,transparent,var(--c) 50%,transparent);box-shadow:0 0 12px var(--c);animation:hrcLine 1.6s .3s cubic-bezier(.6,0,.2,1) forwards}@keyframes hrcLine{to{width:420px}}@media(prefers-reduced-motion:reduce){.hrc-line,.hrc-eq span,.hrc-hl{animation:none!important;width:380px}}
+
+.hrc-sign{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:baseline;border-right:3px solid #c9a24a;padding:4px 16px 4px 0;margin:6px 0 4px;font-family:Assistant,sans-serif;color:#1b2557}.hrc-sign-from{grid-row:1/3;font-size:14px;font-weight:700;color:#b8902f;letter-spacing:.08em}.hrc-sign-name{font-family:"Frank Ruhl Libre",serif;font-weight:900;font-size:24px;line-height:1.2}.hrc-sign-role{grid-column:2;font-size:15px;opacity:.8}.hrc-sign.is-dark{color:#fff}.hrc-sign.is-dark .hrc-sign-from{color:#e2c27a}@media(max-width:767px){.hrc-sign{width:fit-content;margin-inline:auto}}
+
+.elementor-element-ab2b867{width:100%!important;max-width:420px!important}
+.mlt{position:relative;box-sizing:border-box;margin:30px 0 0;width:100%;max-width:420px;padding:18px 22px 16px;border-radius:18px;background:linear-gradient(160deg,#fbf6ea 0%,#f3ead3 100%);color:#1b2557;font-family:Assistant,sans-serif;text-align:right;box-shadow:0 26px 50px -28px rgba(0,0,0,.65),inset 0 0 0 1px rgba(201,162,74,.55)}
+.mlt:before{content:"";position:absolute;inset:6px;border-radius:13px;border:1px dashed rgba(184,144,47,.35);pointer-events:none}
+.mlt-seal{position:absolute;top:-16px;left:20px;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 30%,#e2c27a,#b8902f 60%,#8c6b1f);color:#0F1C3C;box-shadow:0 8px 18px -8px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.4)}
+.mlt svg,.mlt-dlg svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.mlt .mlt-eb{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;color:#b8902f;margin-bottom:4px}
+.mlt-t{display:block;font:900 20px/1.25 "Frank Ruhl Libre",serif;color:#1b2557;margin-bottom:10px}
+.mlt .mlt-btn{position:relative;display:inline-flex;align-items:center;gap:7px;cursor:pointer;font:800 14.5px Assistant,sans-serif;background:none!important;border:0!important;border-bottom:2px solid #c9a24a!important;border-radius:0!important;padding:0 0 3px!important;color:#1b2557!important;box-shadow:none!important;transition:gap .2s,color .2s}
+.mlt .mlt-btn svg{width:15px;height:15px;stroke-width:2.4}
+.mlt .mlt-btn:hover,.mlt .mlt-btn:focus-visible{gap:12px;color:#8c6b1f!important;outline:0}
+.mlt-dlg{width:min(640px,calc(100vw - 32px));max-height:calc(100vh - 64px);padding:40px 44px 34px;border:0;border-radius:24px;background:linear-gradient(160deg,#fbf6ea,#f3ead3);color:#1b2557;font-family:Assistant,sans-serif;box-shadow:0 40px 90px -30px rgba(0,0,0,.7),inset 0 0 0 1px rgba(201,162,74,.55)}
+.mlt-dlg::backdrop{background:rgba(10,18,40,.72);backdrop-filter:blur(4px)}
+.mlt-dlg[open]{animation:mltIn .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes mltIn{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+.mlt-dlg .mlt-eb{color:#b8902f;margin-bottom:6px}
+.mlt-dlg .mlt-x-btn{position:absolute;top:16px;left:16px;background:transparent!important;color:#1b2557!important;border:1px solid rgba(27,37,87,.2)!important;border-radius:50%!important;padding:0!important;width:38px!important;height:38px!important;display:flex;align-items:center;justify-content:center;box-shadow:none!important;font-size:15px;cursor:pointer}
+.mlt-dlg .mlt-x-btn:hover,.mlt-dlg .mlt-x-btn:focus-visible{background:rgba(201,162,74,.14)!important;border-color:#c9a24a!important;outline:0}
+.mlt-dt{margin:0 0 18px;font:900 30px/1.2 "Frank Ruhl Libre",serif;color:#1b2557}
+.mlt-body p{margin:0 0 14px;font-size:17px;line-height:1.75;color:#2d3557}
+.mlt-body .mlt-ph{padding:28px 20px;border:1.5px dashed rgba(184,144,47,.5);border-radius:14px;text-align:center;color:#8c6b1f;font-weight:700}
+.mlt-sig{margin-top:22px;padding-right:16px;border-right:3px solid #c9a24a;display:flex;flex-direction:column;gap:2px}
+.mlt-sig b{font:900 22px "Frank Ruhl Libre",serif}
+.mlt-sig span{font-size:14.5px;opacity:.8}
+@media(max-width:767px){.mlt{margin:30px auto 0}.mlt-dlg{padding:34px 22px 26px}.mlt-dt{font-size:25px}}
+
+.hrc-seal{position:relative;width:540px;max-width:100%;margin-inline-end:auto}.hrc-seal img{display:block;width:100%;height:auto;opacity:0;transform:translateX(-160px) rotate(-32deg) scale(1.3);filter:blur(12px)}.hrc-in .hrc-seal img{animation:hrcStamp 1.6s .15s cubic-bezier(.2,.8,.2,1) forwards}@keyframes hrcStamp{0%{opacity:0;transform:translateX(-160px) rotate(-32deg) scale(1.3);filter:blur(12px)}55%{opacity:1;transform:translateX(8px) rotate(4deg) scale(.96);filter:blur(0)}78%{transform:translateX(-3px) rotate(-1.2deg) scale(1.012)}100%{opacity:1;transform:none;filter:none}}.hrc-seal-ring{position:absolute;left:32%;top:56%;width:78%;aspect-ratio:1;border:2px solid rgba(226,194,122,.75);border-radius:50%;transform:translate(-50%,-50%) scale(.55);opacity:0;pointer-events:none;z-index:2;box-shadow:0 0 24px rgba(226,194,122,.35)}.hrc-in .hrc-seal-ring{animation:hrcRipple 1.6s 1s ease-out forwards}.hrc-in .hrc-seal-ring.r2{animation-delay:1.18s}.hrc-in .hrc-seal-ring.r3{animation-delay:1.36s;border-width:1px}@keyframes hrcRipple{0%{opacity:.95;transform:translate(-50%,-50%) scale(.55)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.55)}}.hrc-seal-shine{position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,rgba(255,236,190,0) 38%,rgba(255,236,190,.55) 50%,rgba(255,236,190,0) 62%);background-size:300% 100%;background-position:150% 0;mix-blend-mode:overlay;-webkit-mask:radial-gradient(circle at 32% 56%,#000 52%,transparent 64%);mask:radial-gradient(circle at 32% 56%,#000 52%,transparent 64%)}.hrc-in .hrc-seal-shine{animation:hrcSealShine 7s 2.2s ease-in-out infinite}@keyframes hrcSealShine{0%,45%{background-position:150% 0}75%,100%{background-position:-50% 0}}@media(prefers-reduced-motion:reduce){.hrc-seal img{opacity:1;transform:none;filter:none;animation:none!important}.hrc-seal-ring,.hrc-seal-shine{display:none}}.elementor-editor-preview .hrc-seal img,.elementor-element-edit-mode .hrc-seal img{opacity:1!important;animation:none!important;transform:none!important;filter:none!important}
+
+.hrg{width:100%;max-width:1100px;margin:36px auto 0;display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:30px;padding:48px 56px;border-radius:28px;background:radial-gradient(700px 380px at 15% 50%,#24356f 0%,transparent 70%),linear-gradient(135deg,#0F1C3C,#1b2557);color:#fff!important;text-decoration:none!important;font-family:Assistant,sans-serif;text-align:right;position:relative;overflow:hidden;box-shadow:0 40px 70px -40px rgba(15,28,60,.85);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.hrg:before{content:"";position:absolute;inset:0;border-radius:28px;padding:1px;background:linear-gradient(135deg,rgba(201,162,74,.7),transparent 40%,transparent 60%,rgba(201,162,74,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.hrg:hover{transform:translateY(-4px);box-shadow:0 50px 80px -40px rgba(15,28,60,.95)}
+.hrg-tx{display:flex;flex-direction:column;gap:14px;position:relative;z-index:1}
+.hrg-eb{font-weight:700;font-size:14px;letter-spacing:.16em;color:#e2c27a}
+.hrg-t{font:900 clamp(28px,3.4vw,40px)/1.2 "Frank Ruhl Libre",serif;color:#fff}
+.hrg-d{font-size:17px;font-weight:600;color:#c9cfe4;line-height:1.6}
+.hrg-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.hrg-tags i{font-style:normal;font-size:13px;font-weight:700;color:#d9deec;padding:4px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04)}
+.hrg-sub{font-size:13px;font-weight:700;letter-spacing:.04em;color:#9aa3c7;margin-top:-4px}
+.hrg-btn{align-self:flex-start;margin-top:10px;display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 32px;border-radius:999px;background:#c9a24a;color:#0F1C3C;font-weight:800;font-size:17px;box-shadow:0 14px 30px -12px rgba(201,162,74,.6);transition:background .25s,gap .25s}
+.hrg-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.hrg:hover .hrg-btn{background:#e2c27a;gap:16px}
+.hrg-vis{position:relative;height:300px;display:block}
+.hrg-doc{position:absolute;top:50%;left:50%;width:200px;height:260px;margin:-130px 0 0 -100px;border-radius:16px;background:#F5F7FC;box-shadow:0 30px 50px -20px rgba(0,0,0,.55);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.hrg-doc.d3{background:#cfd6ea;transform:rotate(-12deg) translate(-38px,8px)}
+.hrg-doc.d2{background:#e3e8f4;transform:rotate(-5deg) translate(-16px,2px)}
+.hrg-doc.d1{transform:rotate(4deg);padding:28px 24px;display:flex;flex-direction:column;gap:12px;border-top:4px solid #c9a24a}
+.hrg-doc.d1 b{width:60%;height:12px;border-radius:6px;background:#1b2557}
+.hrg-doc.d1 s{display:block;height:7px;border-radius:4px;background:#d6dcec}
+.hrg-doc.d1 s.sh{width:70%}
+.hrg-doc.d1 em{margin-top:auto;align-self:flex-end;width:46px;height:46px;border-radius:50%;border:2px solid #c9a24a;background:radial-gradient(circle,#f3e6c4 0 40%,transparent 41%)}
+.hrg:hover .hrg-doc.d3{transform:rotate(-20deg) translate(-70px,14px)}
+.hrg:hover .hrg-doc.d2{transform:rotate(-9deg) translate(-34px,4px)}
+.hrg:hover .hrg-doc.d1{transform:rotate(6deg) translate(10px,-6px)}
+@media(max-width:900px){.hrg{grid-template-columns:1fr;padding:36px 26px 30px}.hrg-vis{order:-1;height:200px}.hrg-doc{width:140px;height:180px;margin:-90px 0 0 -70px}.hrg-doc.d1{padding:20px 16px;gap:9px}.hrg-doc.d1 em{width:34px;height:34px}.hrg-btn{align-self:stretch;justify-content:center}}
+
+.hr360{width:100%;max-width:1100px;margin:18px auto 0;display:flex;align-items:center;gap:18px;padding:20px 26px;border-radius:20px;background:#fff;border:1px solid rgba(201,162,74,.35);box-shadow:0 18px 36px -28px rgba(27,37,87,.4);font-family:Assistant,sans-serif;text-align:right}
+.hr360 svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hr360-ic{width:50px;height:50px;flex:none;border-radius:50%;border:1px solid #c9a24a;color:#b8902f;display:flex;align-items:center;justify-content:center}
+.hr360-ic svg{width:24px;height:24px}
+.hr360-tx{flex:1;display:flex;flex-direction:column;gap:3px}
+.hr360-tx b{font:900 19px/1.3 "Frank Ruhl Libre",serif;color:#1b2557}
+.hr360-tx span{font-size:15px;font-weight:600;color:#5b6283}
+.hr360-btn{flex:none;display:inline-flex;align-items:center;height:50px;padding:0 26px;border-radius:999px;background:#c9a24a;color:#0F1C3C!important;font-weight:800;font-size:16px;text-decoration:none!important;box-shadow:0 14px 30px -12px rgba(201,162,74,.55);transition:background .2s,box-shadow .2s}
+.hr360-btn:hover{background:#e2c27a;box-shadow:0 16px 32px -12px rgba(201,162,74,.7)}
+@media(max-width:767px){.hr360{flex-wrap:wrap;padding:18px}.hr360-btn{width:100%;justify-content:center}}
+
+.hrk{width:100%;max-width:1100px;margin:36px auto 0;display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:30px;padding:46px 54px;border-radius:28px;background:#fff;border:1px solid rgba(201,162,74,.45);box-shadow:0 34px 64px -42px rgba(27,37,87,.55);color:#1b2557!important;text-decoration:none!important;font-family:Assistant,sans-serif;text-align:right;position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.hrk:before{content:"";position:absolute;inset:0;background:radial-gradient(520px 300px at 10% 60%,rgba(201,162,74,.12),transparent 70%),radial-gradient(rgba(27,37,87,.06) 1px,transparent 1.3px);background-size:auto,20px 20px;pointer-events:none}
+.hrk:hover{transform:translateY(-4px);border-color:#c9a24a;box-shadow:0 44px 74px -40px rgba(27,37,87,.6)}
+.hrk svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hrk-tx{display:flex;flex-direction:column;gap:14px;position:relative;z-index:1}
+.hrk-eb{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;font-size:13px;font-weight:800;color:#8c6b1f;background:rgba(201,162,74,.12);padding:5px 13px;border-radius:999px}
+.hrk-eb svg{width:15px;height:15px}
+.hrk-t{font:900 clamp(26px,3.2vw,38px)/1.2 "Frank Ruhl Libre",serif;color:#1b2557}
+.hrk-d{font-size:17px;font-weight:600;color:#5b6283;line-height:1.6}
+.hrk-tags{display:flex;flex-wrap:wrap;gap:8px}
+.hrk-tags i{display:inline-flex;align-items:center;gap:6px;font-style:normal;font-size:13.5px;font-weight:800;color:#1b2557;padding:6px 13px;border-radius:999px;background:#F0F3FA}
+.hrk-tags svg{width:15px;height:15px;color:#b8902f}
+.hrk-btn{align-self:flex-start;margin-top:8px;display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 32px;border-radius:999px;background:#1b2557;color:#fff;font-weight:800;font-size:17px;box-shadow:0 14px 30px -12px rgba(27,37,87,.55);transition:background .25s,gap .25s}
+.hrk-btn svg{width:18px;height:18px;stroke-width:2.2}
+.hrk:hover .hrk-btn{background:#0F1C3C;gap:16px}
+.hrk-vis{position:relative;height:280px;display:block}
+.hrk-body{position:absolute;left:12%;right:12%;bottom:20px;height:140px;border-radius:16px;background:linear-gradient(160deg,#2a3c7a,#1b2557 60%,#121f48);box-shadow:0 30px 50px -20px rgba(15,28,60,.6)}
+.hrk-body b{position:absolute;top:0;bottom:0;left:50%;width:28px;margin-left:-14px;background:linear-gradient(90deg,#b8902f,#e2c27a,#b8902f)}
+.hrk-lid{position:absolute;left:8%;right:8%;bottom:148px;height:32px;border-radius:10px;background:linear-gradient(160deg,#33468a,#1f2c63);transform:rotate(-7deg);transform-origin:left bottom;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.hrk-lid:after{content:"";position:absolute;top:0;bottom:0;left:50%;width:28px;margin-left:-14px;background:linear-gradient(90deg,#b8902f,#e2c27a,#b8902f)}
+.hrk-card{position:absolute;bottom:120px;width:130px;height:160px;border-radius:12px;background:#F5F7FC;box-shadow:0 14px 30px -14px rgba(15,28,60,.5);border-top:4px solid #c9a24a;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.hrk-card.c1{left:24%;transform:rotate(-8deg)}
+.hrk-card.c2{left:42%;transform:rotate(7deg);background:#e3e8f4}
+.hrk:hover .hrk-lid{transform:rotate(-16deg) translateY(-6px)}
+.hrk:hover .hrk-card.c1{transform:rotate(-12deg) translateY(-18px)}
+.hrk:hover .hrk-card.c2{transform:rotate(11deg) translateY(-26px)}
+@media(max-width:900px){.hrk{grid-template-columns:1fr;padding:32px 24px 28px}.hrk-vis{order:-1;height:210px}.hrk-btn{align-self:stretch;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.hrk-lid,.hrk-card{transition:none}}
+
+.hrp2{width:100%;max-width:1100px;margin:36px auto 0;padding:44px 52px;border-radius:28px;background:radial-gradient(700px 380px at 15% 50%,#24356f 0%,transparent 70%),linear-gradient(135deg,#0F1C3C,#1b2557);color:#fff;font-family:Assistant,sans-serif;text-align:right;position:relative;overflow:hidden;box-shadow:0 40px 70px -40px rgba(15,28,60,.85);box-sizing:border-box}
+.hrp2 *{box-sizing:border-box}
+.hrp2:before{content:"";position:absolute;inset:0;border-radius:28px;padding:1px;background:linear-gradient(135deg,rgba(201,162,74,.7),transparent 40%,transparent 60%,rgba(201,162,74,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.hrp2 svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hrp2-top{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding-bottom:30px;margin-bottom:30px;border-bottom:1px solid rgba(201,162,74,.25)}
+.hrp2-t{font:900 clamp(26px,3.2vw,38px)/1.2 "Frank Ruhl Libre",serif;color:#fff}
+.hrp2-lead{font-size:16px;font-weight:600;color:#c8cee6;max-width:560px;line-height:1.55}
+.hrp2-cols{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:52px}
+.hrp2-cols:before{content:"";position:absolute;top:0;bottom:0;left:50%;width:1px;background:linear-gradient(transparent,rgba(201,162,74,.4),transparent)}
+.hrp2-col{display:flex;flex-direction:column;gap:16px}
+.hrp2-lb{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;font-size:13px;font-weight:800;color:#e2c27a;background:rgba(201,162,74,.14);border:1px solid rgba(201,162,74,.35);padding:5px 13px;border-radius:999px}
+.hrp2-lb svg{width:15px;height:15px}
+.hrp2-rows{display:flex;flex-direction:column;gap:8px}
+.hrp2-row{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);text-decoration:none!important;color:#fff!important;transition:background .2s,border-color .2s,transform .2s}
+.hrp2-row:hover,.hrp2-row:focus-visible{background:rgba(201,162,74,.12);border-color:rgba(201,162,74,.55);transform:translateX(-4px);outline:0}
+.hrp2-row i{width:10px;height:10px;border-radius:50%;flex:none}
+.hrp2-row i.o{background:#f59e0b;box-shadow:0 0 0 4px rgba(245,158,11,.2)}
+.hrp2-row i.r{background:#ef4444;box-shadow:0 0 0 4px rgba(239,68,68,.2)}
+.hrp2-row i.g{background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+.hrp2-row i.y{background:#e2c27a;box-shadow:0 0 0 4px rgba(226,194,122,.2)}
+.hrp2-row span{flex:1;min-width:0}
+.hrp2-row b{display:block;font-size:16px;font-weight:800}
+.hrp2-row small{display:block;font-size:13px;font-weight:600;color:#aab2d1;margin-top:2px}
+.hrp2-row em{font-style:normal;color:#e2c27a;font-weight:800;opacity:.6;transition:opacity .2s}
+.hrp2-row:hover em{opacity:1}
+.hrp2-btn{align-self:flex-start;margin-top:4px;display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 30px;border-radius:999px;background:#c9a24a;color:#0F1C3C!important;font-weight:800;font-size:17px;text-decoration:none!important;box-shadow:0 14px 30px -12px rgba(201,162,74,.6);transition:background .25s,gap .25s}
+.hrp2-btn.alt{background:transparent;color:#e2c27a!important;border:1.5px solid rgba(201,162,74,.7);box-shadow:none}
+.hrp2-btn.alt:hover,.hrp2-btn.alt:focus-visible{background:rgba(201,162,74,.14)}
+.hrp2-btn svg{width:18px;height:18px;stroke-width:2.2}
+.hrp2-btn:hover,.hrp2-btn:focus-visible{background:#e2c27a;gap:16px;outline:0}
+@media(max-width:900px){.hrp2{padding:30px 20px}.hrp2-cols{grid-template-columns:1fr;gap:34px}.hrp2-cols:before{display:none}.hrp2-col+.hrp2-col{padding-top:30px;border-top:1px solid rgba(201,162,74,.25)}}
+@media(prefers-reduced-motion:reduce){.hrp2-row,.hrp2-btn{transition:none}}
+
+.hrl{width:100%;max-width:1100px;margin:36px auto 0;display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:30px;padding:46px 54px;border-radius:28px;background:linear-gradient(135deg,#F5F7FC,#fff 60%);border:1px solid rgba(27,37,87,.1);box-shadow:0 34px 64px -42px rgba(27,37,87,.55);color:#1b2557!important;text-decoration:none!important;font-family:Assistant,sans-serif;text-align:right;position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.hrl:after{content:"";position:absolute;top:0;right:54px;width:90px;height:5px;border-radius:0 0 6px 6px;background:#c9a24a}
+.hrl:hover,.hrl:focus-visible{transform:translateY(-4px);border-color:rgba(201,162,74,.6);box-shadow:0 44px 74px -40px rgba(27,37,87,.6);outline:0}
+.hrl svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hrl-tx{display:flex;flex-direction:column;gap:14px;position:relative;z-index:1}
+.hrl-eb{font-size:13.5px;font-weight:800;letter-spacing:.14em;color:#b8902f}
+.hrl-t{font:900 clamp(26px,3.2vw,38px)/1.2 "Frank Ruhl Libre",serif;color:#1b2557}
+.hrl-d{font-size:17px;font-weight:600;color:#5b6283;line-height:1.6}
+.hrl-tags{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.hrl-tags span{font-size:13px;font-weight:800;color:#8a90ad}
+.hrl-tags i{font-style:normal;font-size:13.5px;font-weight:800;color:#fff;background:#1b2557;padding:5px 13px;border-radius:999px}
+.hrl-btn{align-self:flex-start;margin-top:8px;display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 32px;border-radius:999px;background:#1b2557;color:#fff;font-weight:800;font-size:17px;box-shadow:0 14px 30px -12px rgba(27,37,87,.55);transition:background .25s,gap .25s}
+.hrl-btn svg{width:18px;height:18px;stroke-width:2.2}
+.hrl:hover .hrl-btn{background:#0F1C3C;gap:16px}
+.hrl-vis{position:relative;height:270px;display:block}
+.hrl-q{position:absolute;width:220px;height:180px;border-radius:20px;background:#fff;box-shadow:0 26px 46px -22px rgba(15,28,60,.45);padding:22px;display:flex;flex-direction:column;gap:10px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.hrl-q s{display:block;height:7px;border-radius:4px;background:#d6dcec}.hrl-q s.sh{width:60%}
+.hrl-q.q2{left:8%;top:10px;transform:rotate(-7deg);background:#e9edf7}
+.hrl-q.q2 b{width:50%;height:10px;border-radius:5px;background:#9aa6c9}
+.hrl-q.q1{left:24%;top:60px;transform:rotate(4deg);border-top:4px solid #c9a24a}
+.hrl-q em{position:absolute;top:10px;left:18px;font:900 64px/1 "Frank Ruhl Libre",serif;font-style:normal;color:rgba(201,162,74,.5)}
+.hrl-bulb{width:50px;height:50px;border-radius:15px;background:#1b2557;color:#e2c27a;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 6px rgba(201,162,74,.15);margin-bottom:4px}
+.hrl-bulb svg{width:26px;height:26px}
+.hrl:hover .hrl-q.q1{transform:rotate(1deg) translateY(-10px)}
+.hrl:hover .hrl-q.q2{transform:rotate(-11deg) translateX(-10px)}
+@media(max-width:900px){.hrl{grid-template-columns:1fr;padding:32px 22px 28px}.hrl-vis{order:-1;height:230px}.hrl-q{width:190px;height:160px}.hrl-btn{align-self:stretch;justify-content:center}.hrl:after{right:22px}}
+@media(prefers-reduced-motion:reduce){.hrl-q{transition:none}}
+
+.happ{width:100%;max-width:1100px;margin:0 auto;font-family:Assistant,sans-serif;display:flex;align-items:center;gap:32px;padding:22px 28px;border-radius:22px;background:#F0F3FA;border:1px solid #e3e7f1}
+.happ-head{flex:none;display:flex;flex-direction:column;gap:4px;padding-left:28px;border-left:1px solid #d6dbea}
+.happ-eb{font-size:12.5px;font-weight:800;letter-spacing:.12em;color:#b8902f}
+.happ-ttl{font:900 22px/1.15 "Frank Ruhl Libre",serif;color:#1b2557}
+.happ .happ-grid{flex:1}
+.happ svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.happ-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;justify-items:center}
+.happ-a{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none!important;width:100%;max-width:150px;padding:10px 4px;border-radius:22px;outline:0}
+.happ-ic{position:relative;width:58px;height:58px;border-radius:18px;display:flex;align-items:center;justify-content:center;color:#e2c27a;background:linear-gradient(145deg,#24356f 0%,#1b2557 45%,#0F1C3C 100%);box-shadow:0 22px 40px -22px rgba(15,28,60,.75),inset 0 1px 0 rgba(255,255,255,.12),inset 0 0 0 1px rgba(201,162,74,.28);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.happ-ic:before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(160deg,rgba(255,255,255,.14),transparent 45%);pointer-events:none}
+.happ-ic svg{width:26px;height:26px;position:relative}
+.happ-n{font:800 14px/1.2 Assistant,sans-serif;color:#1b2557;text-align:center;transition:color .2s}
+.happ-a:hover .happ-ic,.happ-a:focus-visible .happ-ic{transform:translateY(-4px) scale(1.05);box-shadow:0 30px 50px -22px rgba(15,28,60,.85),inset 0 1px 0 rgba(255,255,255,.12),inset 0 0 0 1.5px rgba(201,162,74,.75)}
+.happ-a:hover .happ-n,.happ-a:focus-visible .happ-n{color:#8c6b1f}
+.happ-a:focus-visible .happ-ic{outline:2px solid #c9a24a;outline-offset:4px}
+.happ-a:active .happ-ic{transform:translateY(-2px) scale(.98)}
+.happ-a.is-360 .happ-ic{background:linear-gradient(145deg,#e2c27a 0%,#c9a24a 55%,#a9852f 100%);color:#0F1C3C;box-shadow:0 22px 40px -20px rgba(201,162,74,.75),inset 0 1px 0 rgba(255,255,255,.35)}
+.happ-a.is-360 .happ-n{color:#8c6b1f}
+.happ-badge{position:absolute;top:-7px;left:-9px;min-width:22px;height:20px;padding:0 5px;line-height:16px!important;font-size:10px!important;border-radius:999px;background:#0F1C3C;color:#e2c27a;font:800 12px/26px Assistant,sans-serif;border:2px solid #fff;letter-spacing:.02em}
+@media(max-width:900px){.happ{flex-direction:column;align-items:stretch;gap:16px;padding:20px 16px}.happ-head{padding:0;border:0;text-align:center}.happ-grid{grid-template-columns:repeat(3,1fr);row-gap:16px}}
+@media(prefers-reduced-motion:reduce){.happ-ic{transition:none}}
+
+.hsup{width:100%;max-width:1100px;margin:0 auto;font-family:Assistant,sans-serif;display:flex;align-items:center;gap:32px;padding:22px 28px;border-radius:22px;background:#f0f3fa;border:1px solid #e3e7f1;box-sizing:border-box}
+.hsup *{box-sizing:border-box}
+.hsup-head{flex:0 0 auto;display:flex;flex-direction:column;gap:4px;padding-left:28px;border-left:1px solid #d6dbea}
+.hsup-eb{font-size:12.5px;font-weight:800;letter-spacing:.12em;color:#b8902f}
+.hsup-ttl{font:900 22px/1.15 "Frank Ruhl Libre",serif;color:#1b2557}
+.hsup-grid{flex:1 1 0%;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;justify-items:center}
+.hsup-c{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%;max-width:200px;padding:10px 4px;text-align:center}
+.hsup-ic{position:relative;width:58px;height:58px;border-radius:18px;display:flex;align-items:center;justify-content:center;color:#e2c27a;background:linear-gradient(145deg,#24356f 0%,#1b2557 45%,#0F1C3C 100%);box-shadow:0 22px 40px -22px rgba(15,28,60,.75),inset 0 1px 0 rgba(255,255,255,.12),inset 0 0 0 1px rgba(201,162,74,.28);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.hsup-ic:before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(160deg,rgba(255,255,255,.14),transparent 45%);pointer-events:none}
+.hsup-ic svg{width:26px;height:26px;position:relative;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.hsup-c:hover .hsup-ic{transform:translateY(-4px) scale(1.05);box-shadow:0 30px 50px -22px rgba(15,28,60,.85),inset 0 1px 0 rgba(255,255,255,.12),inset 0 0 0 1.5px rgba(201,162,74,.75)}
+.hsup-n{font:800 14px/1.2 Assistant,sans-serif;color:#1b2557}
+.hsup-l{display:flex;flex-direction:column;gap:2px}
+.hsup-l a{font:600 13px/1.35 Assistant,sans-serif;color:#4a5578;text-decoration:none;transition:color .2s}
+.hsup-l a:hover,.hsup-l a:focus-visible{color:#8c6b1f}
+.hsup-l a[dir=ltr]{unicode-bidi:isolate}
+@media(max-width:900px){.hsup{flex-direction:column;align-items:stretch;gap:16px;padding:20px 16px}.hsup-head{padding:0;border:0;text-align:center}.hsup-grid{grid-template-columns:repeat(2,1fr);row-gap:16px}}
+@media(prefers-reduced-motion:reduce){.hsup-ic{transition:none}}
+
+html{scroll-behavior:smooth}#mission,#letters,#orders,#training,#reports,#learning,#systems,#follow{scroll-margin-top:70px}.hrc-nav{position:fixed;z-index:9990;top:var(--wp-admin--admin-bar--height,0px);left:0;right:0;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 max(20px,calc((100vw - 1140px)/2));background:rgba(15,28,60,.82);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid rgba(226,194,122,.28);transform:translateY(-120%);transition:transform .55s cubic-bezier(.2,.8,.2,1);font-family:Assistant,sans-serif}.hrc-nav.show{transform:none}.hrc-nav-brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:"Frank Ruhl Libre",serif;font-weight:900;font-size:20px}.hrc-nav-brand img{height:38px;width:auto;background:radial-gradient(circle,#FBF3E4,#DCE2EE);border-radius:50%;padding:4px 8px}.hrc-nav-links{display:flex;gap:6px;align-items:center}.hrc-nav-links a{color:#D9DEEC;text-decoration:none;font-weight:700;font-size:16px;padding:8px 14px;border-radius:30px;transition:color .3s,background .3s}.hrc-nav-links a:hover{color:#E2C27A}.hrc-nav-links a.cta{border:1px solid #C9A24A;color:#E2C27A}.hrc-nav-links a.cta:hover{background:#C9A24A;color:#0F1C3C}@media(max-width:767px){.hrc-nav{height:56px;padding:0 10px}.hrc-nav-brand span{display:none}.hrc-nav-links a{font-size:14px;padding:6px 9px}.hrc-nav-links a.cta{display:none}}.hrc-nav-links a.is-active{color:#e2c27a!important;position:relative}.hrc-nav-links a.is-active:after{content:"";position:absolute;right:0;left:0;bottom:-8px;height:2px;border-radius:2px;background:#c9a24a}.hrc-nav{background:rgba(15,28,60,.95)!important;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 10px 30px -14px rgba(0,0,0,.6)!important;border-bottom:1px solid rgba(201,162,74,.28)!important}.hrc-nav-brand{display:inline-flex!important;align-items:center!important;gap:12px!important;text-decoration:none!important}.hrc-nav-brand img{width:50px!important;height:50px!important;max-width:none!important;padding:4px!important;background:#fff!important;border-radius:50%!important;object-fit:contain!important;box-shadow:0 0 0 2px #c9a24a,0 6px 16px rgba(0,0,0,.45)!important;transition:transform .25s}.hrc-nav-brand:hover img{transform:scale(1.06)}.hrc-nav-brand span{color:#fff!important;font-size:19px!important;font-weight:800!important;letter-spacing:.01em}@media(max-width:600px){.hrc-nav-brand img{width:42px!important;height:42px!important}.hrc-nav-brand span{font-size:16px!important}}
+
+.hrc-nav a:focus-visible{outline:2px solid #c9a24a;outline-offset:3px;border-radius:30px}
+
+.hrc-nav{background:rgba(15,28,60,.97)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;height:68px!important}
+.hrc-nav-links{gap:2px!important;flex:1;justify-content:center}
+.hrc-nav-links a{position:relative;display:inline-flex!important;align-items:center;gap:7px;padding:9px 13px!important;font-size:15px!important;color:#cfd5e8!important;border-radius:12px!important;white-space:nowrap;transition:color .2s,background .2s!important}
+.hrc-nav-links a small{font:900 12px "Frank Ruhl Libre",serif;color:#8a93b8;transition:color .2s}
+.hrc-nav-links a:hover{color:#fff!important;background:rgba(255,255,255,.06)}
+.hrc-nav-links a:hover small{color:#e2c27a}
+.hrc-nav-links a.is-active{color:#fff!important;background:rgba(201,162,74,.14)}
+.hrc-nav-links a.is-active small{color:#e2c27a}
+.hrc-nav-links a.is-active:after{content:"";position:absolute;right:14px;left:14px;bottom:-12px;height:2px;border-radius:2px;background:#c9a24a}
+.hrc-nav-links a.key{color:#e2c27a!important}
+.hrc-nav-links a.key small{color:#c9a24a}
+.hrc-nav-links a:focus-visible{outline:2px solid #c9a24a;outline-offset:2px}
+.hrc-prog{position:absolute;right:0;left:0;bottom:0;height:2px;background:rgba(255,255,255,.06)}
+.hrc-prog i{position:absolute;right:0;top:0;bottom:0;width:100%;background:linear-gradient(270deg,#c9a24a,#e2c27a);transform-origin:right;transform:scaleX(0)}
+.hrc-burger{all:unset;display:none;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:999px;border:1px solid rgba(201,162,74,.55);color:#e2c27a;font:800 14px Assistant,sans-serif;cursor:pointer}
+.hrc-burger svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.hrc-burger:focus-visible{box-shadow:0 0 0 3px rgba(201,162,74,.45)}
+@media(max-width:1280px){.hrc-nav-links a{padding:8px 9px!important;font-size:14px!important}.hrc-nav-links a small{display:none}}
+@media(max-width:1024px){.hrc-nav-links{display:none!important}.hrc-burger{display:inline-flex}.hrc-nav{height:60px!important}}
+
+.is-off,.is-off *{animation-play-state:paused!important}
+
+.hrc-nav{padding-right:22px!important}
+.hrc-nav-brand{margin-left:auto}
+.hrc-nav-links{flex:1;justify-content:center;gap:0!important}
+.hrc-nav-links a{background:transparent!important;padding:8px 18px!important;color:#cfd5e8!important;font-weight:700!important;border-radius:0!important}
+.hrc-nav-links a small{display:none!important}
+.hrc-nav-links a+a:before{content:"";position:absolute;right:0;top:50%;width:1px;height:16px;margin-top:-8px;background:linear-gradient(180deg,transparent,#c9a24a,transparent);opacity:.9}
+.hrc-nav-links a:hover{color:#fff!important}
+.hrc-nav-links a.is-active{color:#e2c27a!important;background:transparent!important}
+.hrc-nav-links a:after{content:"";position:absolute;right:18px;left:18px;bottom:-14px;height:2px;border-radius:2px;background:#c9a24a;transform:scaleX(0);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.hrc-nav-links a.is-active:after{transform:scaleX(1)}
+.hrc-nav-links a.key,.hrc-nav-links a.key small{color:inherit!important}
+@media(max-width:1280px){.hrc-nav-links a{padding:8px 12px!important;font-size:14.5px!important}.hrc-nav-links a:after{right:12px;left:12px}}
+
+.hix{position:fixed;z-index:9970;right:18px;top:50%;transform:translateY(-50%);font-family:Assistant,sans-serif;opacity:0;pointer-events:none;transition:opacity .35s}
+.hix.show{opacity:1;pointer-events:auto}
+.hix-rail{list-style:none;margin:0;padding:10px 8px;display:flex;flex-direction:column;gap:2px;border-radius:999px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(27,37,87,.1);box-shadow:0 14px 30px -18px rgba(15,28,60,.45)}
+.hix-rail li{margin:0;padding:0}
+.hix-a{position:relative;display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;text-decoration:none!important;outline:0}
+.hix-a i{width:8px;height:8px;border-radius:50%;background:#b4bbd3;transition:all .25s}
+.hix-a:hover i,.hix-a:focus-visible i{background:#c9a24a;transform:scale(1.25)}
+.hix-a[aria-current="true"] i{width:10px;height:22px;border-radius:6px;background:#1b2557;box-shadow:0 0 0 3px rgba(201,162,74,.35)}
+.hix-a:focus-visible{box-shadow:0 0 0 2px #c9a24a}
+.hix-lb{position:absolute;right:calc(100% + 12px);top:50%;transform:translate(6px,-50%);white-space:nowrap;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:#0F1C3C;color:#fff;font-size:13.5px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;box-shadow:0 10px 22px -10px rgba(0,0,0,.5)}
+.hix-lb small{font-size:11px;font-weight:800;color:#e2c27a;letter-spacing:.06em}
+.hix-a:hover .hix-lb,.hix-a:focus-visible .hix-lb{opacity:1;transform:translate(0,-50%)}
+.hix-fab{all:unset;box-sizing:border-box;position:fixed;z-index:9970;left:14px;bottom:16px;display:none;align-items:center;gap:8px;height:46px;padding:0 16px;border-radius:999px;background:rgba(15,28,60,.94)!important;color:#e2c27a!important;border:1px solid rgba(201,162,74,.5);font:800 14px Assistant,sans-serif;cursor:pointer;box-shadow:0 12px 26px -12px rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .3s}
+.hix-fab.show{opacity:1;pointer-events:auto}
+.hix-fab svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.hix-fab:focus-visible{box-shadow:0 0 0 3px rgba(201,162,74,.5)}
+.hix-sh{position:fixed;inset:0;z-index:99980;font-family:Assistant,sans-serif}
+.hix-sh[hidden]{display:none}
+.hix-ov{position:absolute;inset:0;background:rgba(10,18,40,.5);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.hix-pan{position:absolute;right:0;left:0;bottom:0;max-height:82vh;overflow-y:auto;background:#fff;border-radius:22px 22px 0 0;padding:18px 18px 26px;animation:hixUp .3s cubic-bezier(.2,.8,.2,1);text-align:right}
+@keyframes hixUp{from{transform:translateY(40px);opacity:0}}
+.hix-ph{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.hix-ph b{font:900 22px "Frank Ruhl Libre",serif;color:#1b2557}
+.hix-sh .hix-x{all:unset;cursor:pointer;width:36px;height:36px;border-radius:50%;background:#F0F3FA!important;color:#1b2557!important;display:flex;align-items:center;justify-content:center;font-size:14px}
+.hix-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.hix-list li{margin:0}
+.hix-list a{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:14px;border:1px solid #e6e9f2;text-decoration:none!important;color:#1b2557!important;font-weight:800;font-size:16px}
+.hix-list a small{width:34px;flex:none;font:900 15px "Frank Ruhl Libre",serif;color:#b8902f}
+.hix-list a[aria-current="true"]{background:#1b2557;border-color:#1b2557;color:#fff!important}
+.hix-list a[aria-current="true"] small{color:#e2c27a}
+.hix-pages{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;padding-top:14px;border-top:1px dashed #dfe3ef}
+.hix-pages span{width:100%;font-size:12.5px;font-weight:800;letter-spacing:.1em;color:#b8902f}
+.hix-pages a{padding:7px 14px;border-radius:999px;background:#F0F3FA;color:#1b2557!important;text-decoration:none!important;font-weight:800;font-size:14px}
+@media(max-width:1024px){.hix{display:none}.hix-fab{display:inline-flex}}
+@media(prefers-reduced-motion:reduce){.hix,.hix-fab,.hix-pan{transition:none;animation:none}}
+.hix,.hix-fab{display:none!important}
+
+.hu{position:fixed;z-index:9995;top:calc(var(--wp-admin--admin-bar--height,0px) + 10px);left:18px;font-family:Assistant,sans-serif;text-align:right}
+.hu svg{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.hu .hu-chip{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:6px;height:44px;padding:3px 3px 3px 10px;border-radius:999px;background:rgba(15,28,60,.88)!important;border:1px solid rgba(201,162,74,.45);box-shadow:0 10px 24px -12px rgba(0,0,0,.6);transition:border-color .2s,transform .2s;color:#e2c27a!important}
+.hu .hu-chip:hover,.hu .hu-chip:focus-visible,.hu .hu-chip[aria-expanded="true"]{border-color:#c9a24a;background:rgba(15,28,60,.96)!important;outline:0}
+.hu .hu-chip:focus-visible{box-shadow:0 0 0 3px rgba(201,162,74,.45)}
+.hu-av{position:relative;width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#38bdf8,#0ea5e9);color:#0F1C3C;display:flex;align-items:center;justify-content:center;font:900 17px "Frank Ruhl Libre",serif;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.hu-dot{position:absolute;bottom:-1px;left:-1px;width:11px;height:11px;border-radius:50%;background:#22c55e;border:2px solid #0F1C3C}
+.hu-car{width:15px;height:15px;transition:transform .25s}
+.hu .hu-chip[aria-expanded="true"] .hu-car{transform:rotate(180deg)}
+.hu-pan{position:absolute;top:54px;left:0;width:370px;max-width:calc(100vw - 24px);border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -20px rgba(15,28,60,.55),0 0 0 1px rgba(27,37,87,.08);transform-origin:top left;animation:huIn .22s cubic-bezier(.2,.8,.2,1)}
+.hu-pan[hidden]{display:none}
+@keyframes huIn{from{opacity:0;transform:translateY(-6px) scale(.98)}to{opacity:1;transform:none}}
+.hu-head{background:radial-gradient(400px 200px at 100% 0,#24356f,transparent 70%),linear-gradient(135deg,#0F1C3C,#1b2557);padding:16px 18px 18px;color:#fff}
+.hu-hrow{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.hu-on{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:800;color:#4ade80;background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.45);padding:4px 12px;border-radius:999px}
+.hu-on i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.25)}
+.hu-pro{font-size:12px;font-weight:800;letter-spacing:.08em;color:#9aa3c7;direction:rtl}
+.hu-who{display:flex;align-items:center;gap:14px}
+.hu-big{width:58px;height:58px;flex:none;border-radius:50%;background:linear-gradient(135deg,#38bdf8,#0ea5e9);color:#0F1C3C;display:flex;align-items:center;justify-content:center;font:900 26px "Frank Ruhl Libre",serif;box-shadow:0 0 0 3px rgba(255,255,255,.15)}
+.hu-name{display:block;font:900 22px/1.2 "Frank Ruhl Libre",serif;color:#fff}
+.hu-role{display:flex;align-items:center;gap:6px;margin-top:4px;font-size:14px;font-weight:700;color:#e2c27a}
+.hu-role svg{width:15px;height:15px}
+.hu-body{padding:16px 16px 14px}
+.hu-lrow{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.hu-lrow label{font-size:14px;font-weight:800;color:#1b2557}
+.hu-map{font-size:13px;font-weight:800;color:#0ea5e9!important;text-decoration:none!important}
+.hu-map:hover{text-decoration:underline!important}
+.hu-sel{position:relative}
+.hu-sel select{width:100%;appearance:none;-webkit-appearance:none;font:800 15px Assistant,sans-serif;color:#1b2557;background:#fff;border:1.5px solid #d6dbea;border-radius:12px;padding:11px 14px 11px 40px;cursor:pointer;transition:border-color .2s;direction:rtl}
+.hu-sel select:focus{outline:0;border-color:#c9a24a;box-shadow:0 0 0 3px rgba(201,162,74,.18)}
+.hu-sel svg{position:absolute;left:14px;top:50%;margin-top:-8px;width:16px;height:16px;color:#1b2557;pointer-events:none}
+.hu-desc{margin:8px 2px 14px!important;font-size:13px;font-weight:600;color:#6b7194}
+.hu-items{display:flex;flex-direction:column;gap:8px}
+.hu-it{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;border:1px solid #e6e9f2;background:#fff;text-decoration:none!important;color:#1b2557!important;font-weight:800;font-size:15px;transition:transform .2s,box-shadow .2s,border-color .2s,background .2s}
+.hu-it svg.ic{width:20px;height:20px;flex:none;color:#6b7194}
+.hu-it .lb{flex:1}
+.hu-it .go{font-size:13px;font-weight:800;color:#8a90ad;display:inline-flex;align-items:center;gap:4px}
+.hu-it:hover{transform:translateX(-3px);border-color:#c9a24a;box-shadow:0 10px 20px -14px rgba(27,37,87,.4)}
+.hu-it.red{background:#fff1f2;border-color:#fecdd3;color:#be123c!important}.hu-it.red svg.ic,.hu-it.red .go{color:#e11d48}
+.hu-it.red:hover{border-color:#fb7185}
+.hu-it.gold{background:#fffaeb;border-color:#f3d98b;color:#8c6b1f!important}.hu-it.gold svg.ic,.hu-it.gold .go{color:#b8902f}
+.hu-it.lock{opacity:.5;pointer-events:none;background:#f7f8fb;border-style:dashed}
+.hu-it.lock .go{color:#8a90ad}
+.hrc-nav{padding-left:max(96px,calc((100vw - 1140px)/2))!important}.hu{top:calc(var(--wp-admin--admin-bar--height,0px) + 12px)!important}
+@media(max-width:767px){.hu{top:calc(var(--wp-admin--admin-bar--height,0px) + 8px);left:10px}.hu .hu-chip{height:40px}.hu-av{width:32px;height:32px;font-size:15px}.hu-car{display:none}.hu .hu-chip{padding:3px}.hrc-nav{padding-left:58px!important}.hu-pan{width:calc(100vw - 20px);top:48px}}
+@media(prefers-reduced-motion:reduce){.hu-pan{animation:none}}
+
+.hft2{width:100%;font-family:Assistant,sans-serif;text-align:right}
+.hft2 svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hft2-top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px}
+.hft2-brand{justify-self:start;display:flex;align-items:center;gap:14px;text-decoration:none!important}
+.hft2-logo{width:56px;height:56px;border-radius:50%;background:radial-gradient(circle,#FBF3E4,#DCE2EE);display:grid;place-items:center;box-shadow:0 0 0 1px rgba(226,194,122,.7),0 0 24px rgba(226,194,122,.25);flex:none}
+.hft2-logo img{height:38px;width:auto}
+.hft2-name b{display:block;font:900 23px/1.1 "Frank Ruhl Libre",serif;color:#fff}
+.hft2-name small{display:block;font-size:13px;font-weight:600;color:#9aa3c7;margin-top:3px}
+.hft2-motto{justify-self:center;font:900 22px "Frank Ruhl Libre",serif;color:#e2c27a;letter-spacing:.02em}
+.hft2-360{justify-self:end;display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 22px;border-radius:999px;background:#c9a24a;color:#0F1C3C!important;font-weight:800;font-size:15px;text-decoration:none!important;transition:background .2s}
+.hft2-360:hover,.hft2-360:focus-visible{background:#e2c27a;outline:0}
+.hft2-360 svg{width:17px;height:17px}
+.hft2-line{height:1px;margin:24px 0 16px;background:linear-gradient(90deg,transparent,rgba(201,162,74,.45) 20%,rgba(201,162,74,.45) 80%,transparent)}
+.hft2-bot{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;font-weight:600;color:#8a93b8}
+@media(max-width:767px){.hft2-top{grid-template-columns:1fr;justify-items:center;text-align:center;gap:16px}.hft2-brand{justify-self:center;flex-direction:column;gap:10px}.hft2-motto,.hft2-360{justify-self:center}.hft2-360{width:100%;justify-content:center}.hft2-bot{flex-direction:column;align-items:center;gap:4px}}
+
+body.parent-pageid-4136 .pk-crumbs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+body.parent-pageid-4136 .pk-crumbs > span{opacity:.45}
+body.parent-pageid-4136 :is(.pk-crumbs a[href$="/mashanet/"],a.hrc-back){display:inline-flex;align-items:center;gap:10px;height:38px;padding:0 6px 0 16px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(226,194,122,.45);color:#fff!important;font:700 14px/1 Assistant,sans-serif;text-decoration:none!important;transition:background .25s,border-color .25s}
+body.parent-pageid-4136 :is(.pk-crumbs a[href$="/mashanet/"],a.hrc-back):before{content:"";order:-1;width:26px;height:26px;border-radius:50%;background:#e2c27a;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/14px no-repeat,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/14px no-repeat exclude,linear-gradient(#000 0 0);transition:transform .25s}
+body.parent-pageid-4136 :is(.pk-crumbs a[href$="/mashanet/"],a.hrc-back):hover{background:rgba(226,194,122,.12);border-color:#e2c27a}
+body.parent-pageid-4136 :is(.pk-crumbs a[href$="/mashanet/"],a.hrc-back):hover:before{transform:translateX(2px)}
+body.parent-pageid-4136 a.hrc-back > span{display:none}
+body.parent-pageid-4136 a.hrc-back{margin:0 0 18px}
+.mnt-back{position:fixed;bottom:19px;left:82px;z-index:9998;direction:rtl;display:inline-flex;align-items:center;gap:13px;padding:7px 7px 7px 24px;border-radius:999px;background:rgba(15,28,60,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(226,194,122,.38);color:#fff!important;font-family:Assistant,sans-serif;text-decoration:none!important;box-shadow:0 22px 46px -20px rgba(8,15,35,.8),inset 0 1px 0 rgba(255,255,255,.08);opacity:0;transform:translateY(18px);pointer-events:none;transition:opacity .35s ease,transform .45s cubic-bezier(.2,.8,.2,1),border-color .25s,background .25s}
+.mnt-back.show{opacity:1;transform:none;pointer-events:auto}
+.mnt-back:hover,.mnt-back:focus-visible{border-color:rgba(226,194,122,.8);background:rgba(20,34,72,.97);outline:0}
+.mnt-back-ic{flex:none;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(226,194,122,.12);border:1px solid rgba(226,194,122,.5);color:#e2c27a;transition:background .25s,color .25s,transform .25s}
+.mnt-back:hover .mnt-back-ic,.mnt-back:focus-visible .mnt-back-ic{background:#c9a24a;color:#0F1C3C;transform:translateX(2px)}
+.mnt-back-ic svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.mnt-back-tx{display:flex;flex-direction:column;gap:3px;text-align:right}
+.mnt-back-tx b{font:800 16px/1 Assistant,sans-serif;color:#fff;letter-spacing:.01em}
+.mnt-back-tx small{font:700 11.5px/1 Assistant,sans-serif;color:#e2c27a;letter-spacing:.06em}
+@media(max-width:600px){.mnt-back{bottom:14px;left:74px;gap:10px;padding:6px 6px 6px 18px}.mnt-back-ic{width:38px;height:38px}.mnt-back-tx b{font-size:15px}}
+.mnt-back.solo{left:24px}
+@media(max-width:600px){.mnt-back.solo{left:16px}}
+@media(prefers-reduced-motion:reduce){.mnt-back,.mnt-back-ic{transition:none}}
+
+.mch{--n:#1b2557;--n2:#0F1C3C;--g:#c9a24a;--g2:#e2c27a;--gd:#8c6b1f;position:fixed;right:24px;bottom:24px;z-index:9997;font-family:Assistant,sans-serif;direction:rtl}
+.mch *{box-sizing:border-box}
+.mch .mch-fab{position:relative;width:60px;height:60px;border-radius:50%!important;padding:0!important;border:0!important;cursor:pointer;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#24356f,var(--n2))!important;color:var(--g2)!important;box-shadow:0 18px 36px -14px rgba(8,15,35,.75),0 0 0 2px rgba(226,194,122,.6)!important;transition:transform .25s}
+.mch .mch-fab:hover,.mch .mch-fab:focus-visible{transform:scale(1.06);outline:0}
+.mch-fab svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mch-badge{position:absolute;top:-3px;left:-3px;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:#e0453a;color:#fff;font:800 12px/22px Assistant,sans-serif;text-align:center;box-shadow:0 0 0 2px #fff}
+.mch-badge[hidden]{display:none!important}
+.mch-panel{position:absolute;right:0;bottom:76px;width:360px;height:min(500px,calc(100vh - 140px));display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:#eef1f7;box-shadow:0 34px 70px -24px rgba(8,15,35,.6),0 0 0 1px rgba(27,37,87,.08);transform-origin:bottom right;opacity:0;transform:translateY(14px) scale(.96);pointer-events:none;transition:opacity .3s ease,transform .4s cubic-bezier(.2,.8,.2,1)}
+.mch.open .mch-panel{opacity:1;transform:none;pointer-events:auto}
+.mch-top{display:flex;align-items:center;gap:10px;padding:13px 14px 13px 10px;background:linear-gradient(135deg,var(--n),var(--n2));color:#fff}
+.mch-top b{font:900 18px "Frank Ruhl Libre",serif}
+.mch-st{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:#cfd5e8}
+.mch-live{width:7px;height:7px;border-radius:50%;background:#e0453a;animation:mchPulse 1.8s infinite}
+@keyframes mchPulse{0%{box-shadow:0 0 0 0 rgba(224,69,58,.5)}70%{box-shadow:0 0 0 7px rgba(224,69,58,0)}100%{box-shadow:0 0 0 0 rgba(224,69,58,0)}}
+.mch .mch-x{margin-right:auto;width:32px;height:32px;border-radius:50%!important;padding:0!important;border:1px solid rgba(255,255,255,.22)!important;background:transparent!important;color:#fff!important;font-size:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:none!important}
+.mch .mch-x:hover{border-color:var(--g2)!important;color:var(--g2)!important}
+.mch-feed{flex:1;overflow-y:auto;padding:14px 12px 6px;background-color:#eef1f7;background-image:radial-gradient(rgba(27,37,87,.07) 1px,transparent 1.2px);background-size:18px 18px}
+.mch-day{display:flex;justify-content:center;margin:4px 0 10px}
+.mch-day span{font-size:11.5px;font-weight:800;color:#5a6488;background:#dfe4ef;padding:2px 11px;border-radius:999px}
+.mch-m{display:flex;gap:8px;align-items:flex-start;margin-bottom:10px}
+.mch-m.in{animation:mchIn .4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes mchIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.mch-av{flex:none;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 9px/1 Assistant,sans-serif;color:var(--g2);background:linear-gradient(145deg,#24356f,var(--n2));box-shadow:0 0 0 2px #fff,0 0 0 3px rgba(201,162,74,.55)}
+.mch-b{flex:1;min-width:0;padding:8px 12px 6px;border-radius:14px 4px 14px 14px;background:#fff;box-shadow:0 2px 6px rgba(15,28,60,.06)}
+.mch-m.urgent .mch-b{border-right:3px solid #e0453a}
+.mch-n{display:flex;align-items:center;gap:6px;margin-bottom:2px;font-size:13px;font-weight:800;color:var(--gd)}
+.mch-tag{font-size:10.5px;font-weight:800;padding:1px 7px;border-radius:999px}
+.mch-tag.urgent{color:#b4271e;background:#fde8e6}
+.mch-tag.event{color:#1b2557;background:#e6eaf5}
+.mch-tx{margin:0;font-size:14.5px;line-height:1.55;font-weight:600;color:#1f2747;overflow-wrap:anywhere}
+.mch-tx a{color:var(--n);font-weight:800;text-decoration:underline;text-decoration-color:var(--g)}
+.mch-img{display:block;width:100%;margin:6px 0 3px;border-radius:10px}
+.mch-t{display:block;margin-top:3px;font-size:11.5px;font-weight:700;color:#b4271e;text-align:right}
+.mch-typing{display:flex;align-items:center;gap:8px;margin:0 2px 10px;font-size:13px;font-weight:700;color:#5a6488}
+.mch-dots{display:inline-flex;gap:3px;padding:8px 10px;border-radius:14px;background:#fff;box-shadow:0 2px 6px rgba(15,28,60,.06)}
+.mch-dots i{width:6px;height:6px;border-radius:50%;background:#8a93b8;animation:mchDot 1.2s infinite}
+.mch-dots i:nth-child(2){animation-delay:.15s}.mch-dots i:nth-child(3){animation-delay:.3s}
+@keyframes mchDot{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+.mch-foot{padding:8px 12px;background:#fff;border-top:1px solid #e3e7f1;font-size:11.5px;font-weight:700;color:#8a93b8;text-align:center}
+@media(max-width:600px){.mch{right:16px;bottom:16px}.mch .mch-fab{width:54px;height:54px}.mch-panel{position:fixed;right:10px;left:10px;bottom:82px;width:auto;height:min(460px,calc(100vh - 120px))}}
+@media(prefers-reduced-motion:reduce){.mch-live,.mch-dots i,.mch-m.in,.mch-panel{animation:none;transition:none}}
+
+.mchx-peek{position:fixed;right:24px;bottom:98px;z-index:9998;max-width:290px;direction:rtl;
+    font-family:Assistant,sans-serif;background:#fff;border-radius:16px 16px 4px 16px;
+    box-shadow:0 14px 34px -12px rgba(8,15,35,.45),0 0 0 1px rgba(226,194,122,.55);
+    padding:11px 14px 11px 34px;cursor:pointer;opacity:0;transform:translateY(10px) scale(.96);
+    transform-origin:100% 100%;transition:opacity .35s ease,transform .35s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+  .mchx-peek.on{opacity:1;transform:none;pointer-events:auto}
+  .mchx-peek b{display:block;font-size:13px;font-weight:800;color:#8c6b1f;margin-bottom:2px}
+  .mchx-peek p{margin:0;font-size:14px;line-height:1.45;color:#1c2647;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .mchx-peek .mchx-ty{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:700;color:#5a6488}
+  .mchx-peek .mchx-ty i{width:5px;height:5px;border-radius:50%;background:#8c6b1f;animation:mchxDot 1s infinite}
+  .mchx-peek .mchx-ty i:nth-child(2){animation-delay:.15s}
+  .mchx-peek .mchx-ty i:nth-child(3){animation-delay:.3s}
+  .mchx-peek .mchx-x{position:absolute;left:8px;top:7px;width:20px;height:20px;border:0;background:none;
+    color:#9aa0b8;font-size:13px;line-height:20px;cursor:pointer;padding:0}
+  .mchx-peek .mchx-x:hover{color:#1c2647}
+  @keyframes mchxDot{0%,60%,100%{opacity:.3;transform:translateY(0)}30%{opacity:1;transform:translateY(-3px)}}
+  .mch:not(.open) .mch-fab{animation:mchxBreath 2.8s ease-in-out infinite}
+  .mch:not(.open) .mch-fab::after{content:"";position:absolute;inset:-2px;border-radius:50%;
+    border:2px solid rgba(226,194,122,.85);animation:mchxRing 2.8s ease-out infinite;pointer-events:none}
+  .mch.mchx-hot:not(.open) .mch-fab::after{animation-duration:1.6s}
+  .mch-fab{position:relative}
+  @keyframes mchxRing{0%{transform:scale(1);opacity:.9}70%,100%{transform:scale(1.65);opacity:0}}
+  @keyframes mchxBreath{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+  @media(max-width:600px){.mchx-peek{right:16px;left:16px;max-width:none;bottom:92px}}
+  @media(prefers-reduced-motion:reduce){
+    .mch .mch-fab,.mch .mch-fab::after,.mchx-peek .mchx-ty i{animation:none!important}
+    .mchx-peek{transition:none}
+  }
+
+.pk{--n:#1b2557;--nd:#0F1C3C;--g:#c9a24a;--gd:#b8902f;--gl:#e2c27a;--bg:#F0F3FA;--mut:#6b7194;font-family:Assistant,sans-serif;color:var(--n);text-align:right;overflow-x:clip}
+.pk *{box-sizing:border-box}
+.pk svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pk-wrap{max-width:1040px;margin:0 auto;padding:0 24px;position:relative}
+.pk-hero{position:relative;background:radial-gradient(1100px 560px at 85% -10%,#22336b 0%,transparent 60%),linear-gradient(180deg,#0F1C3C,#111f45);color:#fff;padding:140px 0 60px;overflow:hidden}
+.pk-stars{position:absolute;inset:0;background-image:radial-gradient(1px 1px at 20% 30%,rgba(255,255,255,.5),transparent),radial-gradient(1px 1px at 70% 20%,rgba(255,255,255,.35),transparent),radial-gradient(1.5px 1.5px at 40% 70%,rgba(226,194,122,.5),transparent),radial-gradient(1px 1px at 85% 60%,rgba(255,255,255,.3),transparent),radial-gradient(1px 1px at 10% 85%,rgba(255,255,255,.35),transparent);background-size:420px 320px}
+.pk-rings{position:absolute;width:680px;left:-200px;top:-140px;animation:pkSpin 120s linear infinite}
+@keyframes pkSpin{to{transform:rotate(360deg)}}
+.pk-crumbs{display:flex;gap:10px;font-size:14px;font-weight:700;color:#9aa3c7;margin-bottom:22px}
+.pk-crumbs a{color:#c6cce3;text-decoration:none}.pk-crumbs a:hover{color:var(--gl)}.pk-crumbs b{color:var(--gl)}
+.pk-h1{font:900 clamp(42px,6.5vw,76px)/1 "Frank Ruhl Libre",serif!important;color:#fff!important;margin:0!important}
+.pk-line{width:140px;height:2px;margin:20px 0;background:linear-gradient(270deg,var(--g),transparent)}
+.pk-sub{font-size:20px;font-weight:600;color:#d4d9ea;margin:0 0 30px!important}
+.pk-search{display:flex;align-items:center;gap:14px;max-width:700px;height:64px;padding:0 24px;border-radius:999px;background:#fff;box-shadow:0 30px 60px -30px rgba(0,0,0,.7),0 0 0 6px rgba(255,255,255,.06);transition:box-shadow .25s}
+.pk-search:focus-within{box-shadow:0 30px 60px -30px rgba(0,0,0,.7),0 0 0 6px rgba(201,162,74,.35)}
+.pk-search svg{width:22px;height:22px;color:var(--gd);flex:none}
+.pk-search input{flex:1;min-width:0;border:0!important;outline:0;background:transparent!important;box-shadow:none!important;padding:0!important;font:600 17px Assistant,sans-serif;color:var(--n)}
+.pk-search input::placeholder{color:#8a90ad}
+.pk-search input::-webkit-search-cancel-button{display:none}
+.pk .pk-clear{all:unset;cursor:pointer;width:30px;height:30px;border-radius:50%;background:var(--bg)!important;color:var(--mut)!important;display:flex;align-items:center;justify-content:center;font-size:13px}
+.pk .pk-clear[hidden]{display:none}
+.pk .pk-clear:hover{background:rgba(201,162,74,.18)!important;color:var(--n)!important}
+.pk-hint{margin:12px 6px 0!important;font-size:13px;font-weight:600;color:#9aa3c7}
+.pk-hero-vis{position:absolute;left:max(40px,calc((100vw - 1040px)/2 - 60px));top:50%;width:260px;height:300px;margin-top:-110px;pointer-events:none}
+.pk-doc{position:absolute;top:50%;left:50%;width:180px;height:236px;margin:-118px 0 0 -90px;border-radius:16px;background:#F5F7FC;box-shadow:0 30px 50px -20px rgba(0,0,0,.6);animation:pkFloat 7s ease-in-out infinite}
+.pk-doc.d3{background:#9aa6c9;opacity:.55;transform:rotate(-14deg) translate(-44px,10px);animation-delay:-2s}
+.pk-doc.d2{background:#cfd6ea;opacity:.85;transform:rotate(-6deg) translate(-20px,3px);animation-delay:-1s}
+.pk-doc.d1{transform:rotate(5deg);padding:26px 22px;display:flex;flex-direction:column;gap:11px;border-top:4px solid var(--g)}
+.pk-doc.d1 b{width:60%;height:11px;border-radius:6px;background:var(--n)}
+.pk-doc.d1 s{display:block;height:6px;border-radius:4px;background:#d6dcec}
+.pk-doc.d1 s.sh{width:70%}
+.pk-doc.d1 em{margin-top:auto;align-self:flex-end;width:42px;height:42px;border-radius:50%;border:2px solid var(--g);background:radial-gradient(circle,#f3e6c4 0 40%,transparent 41%)}
+@keyframes pkFloat{50%{margin-top:-126px}}
+.pk-folders,.pk-lib{position:relative;background-color:#fff;background-image:radial-gradient(900px 420px at 100% 0,rgba(201,162,74,.07),transparent 70%),radial-gradient(700px 500px at 0 100%,rgba(27,37,87,.045),transparent 70%),radial-gradient(rgba(27,37,87,.07) 1px,transparent 1.3px);background-size:auto,auto,22px 22px}
+.pk-folders{padding:56px 0 20px}
+.pk-lib{padding:26px 0 90px}
+.pk-folders:before{content:"";position:absolute;inset:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%23c9a24a' stroke-opacity='.10'%3E%3Cpath d='M-50 120 Q150 40 300 120 T650 120'/%3E%3Cpath d='M-50 160 Q150 80 300 160 T650 160'/%3E%3Cpath d='M-50 200 Q150 120 300 200 T650 200'/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 -60px/600px 600px}
+.pk-shead{margin-bottom:22px}
+.pk-eb{display:block;font-weight:700;font-size:14px;letter-spacing:.16em;color:var(--gd);margin-bottom:6px}
+.pk-h2{font:900 38px/1.15 "Frank Ruhl Libre",serif!important;color:var(--n)!important;margin:0!important}
+.pk-fgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.pk .pk-f{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;flex-direction:column;gap:12px;padding:20px 18px 16px;border-radius:18px;background:#fff!important;border:1px solid rgba(27,37,87,.08);box-shadow:0 18px 36px -28px rgba(27,37,87,.45);transition:transform .25s,box-shadow .25s,border-color .25s;text-align:right;color:var(--n)!important;overflow:hidden}
+.pk .pk-f:before{content:"";position:absolute;top:0;right:22px;width:46px;height:5px;border-radius:0 0 5px 5px;background:var(--g)}
+.pk .pk-f:hover,.pk .pk-f:focus-visible{transform:translateY(-4px);border-color:rgba(201,162,74,.6);box-shadow:0 26px 44px -26px rgba(27,37,87,.5);outline:0}
+.pk .pk-f.is-on{background:var(--n)!important;border-color:var(--n);color:#fff!important}
+.pk-f-ic{width:46px;height:46px;border-radius:14px;background:var(--bg);display:flex;align-items:center;justify-content:center;color:var(--n);transition:all .25s}
+.pk-f-ic svg{width:23px;height:23px}
+.pk-f.is-on .pk-f-ic{background:rgba(201,162,74,.16);color:var(--gl)}
+.pk-f-t{font:900 20px/1.2 "Frank Ruhl Libre",serif}
+.pk-f-n{font-size:13px;font-weight:700;color:var(--mut)}
+.pk-f.is-on .pk-f-n{color:var(--gl)}
+.pk-f-types{display:flex;flex-direction:column;gap:3px;border-top:1px dashed #e3e7f1;padding-top:10px;font-size:13px;font-weight:600;color:#5b6283}
+.pk-f-types span{display:flex;justify-content:space-between}
+.pk-f-types b{font-weight:800;color:var(--n)}
+.pk-f.is-on .pk-f-types{border-color:rgba(255,255,255,.15);color:#c6cce3}.pk-f.is-on .pk-f-types b{color:#fff}
+.pk-bar{position:sticky;top:calc(64px + var(--wp-admin--admin-bar--height,0px));z-index:60;display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:12px 0;margin-bottom:8px}
+.pk-bar.stuck:before{content:"";position:absolute;top:0;bottom:0;right:-100vw;left:-100vw;background:inherit;z-index:-1;box-shadow:0 10px 24px -20px rgba(27,37,87,.5)}
+.pk-scr{flex:1;min-width:0;position:relative;display:flex;align-items:center}
+.pk-cats{flex:1;min-width:0;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;scroll-behavior:smooth;-webkit-mask-image:linear-gradient(90deg,var(--mL,#000) 0,#000 48px,#000 calc(100% - 48px),var(--mR,#000) 100%);mask-image:linear-gradient(90deg,var(--mL,#000) 0,#000 48px,#000 calc(100% - 48px),var(--mR,#000) 100%)}
+.pk-cats::-webkit-scrollbar{display:none}
+.pk-scr.fl .pk-cats{--mL:transparent}.pk-scr.fr .pk-cats{--mR:transparent}
+.pk .pk-arr{all:unset;box-sizing:border-box;position:absolute;top:50%;margin-top:-18px;width:36px;height:36px;border-radius:50%;background:#fff!important;border:1px solid rgba(201,162,74,.55);color:var(--n)!important;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:2;box-shadow:0 6px 16px -8px rgba(27,37,87,.45);transition:background .2s,color .2s,transform .2s}
+.pk .pk-arr[hidden]{display:none}
+.pk .pk-arr svg{width:16px;height:16px}
+.pk .pk-arr:hover,.pk .pk-arr:focus-visible{background:var(--g)!important;color:#fff!important;border-color:var(--g);outline:0;transform:scale(1.06)}
+.pk .pk-arr-r{right:-4px;left:auto}.pk .pk-arr-l{left:-4px;right:auto}
+.pk .pk-cat{all:unset;flex:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:var(--bg)!important;font-weight:700;font-size:14.5px;color:var(--n)!important;border:1px solid transparent;transition:all .2s;white-space:nowrap}
+.pk .pk-cat:hover,.pk .pk-cat:focus-visible{background:rgba(201,162,74,.14)!important;border-color:var(--g);outline:0}
+.pk .pk-cat.is-on{background:var(--n)!important;color:#fff!important;border-color:var(--n)}
+.pk .pk-cat i{font-style:normal;font-size:12px;font-weight:800;opacity:.6}
+.pk .pk-jump{all:unset;cursor:pointer;flex:none;width:44px;height:44px;border-radius:50%;background:var(--n)!important;color:var(--gl)!important;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transform:scale(.8);transition:all .25s}
+.pk .pk-jump svg{width:19px;height:19px}
+.pk-bar.stuck .pk-jump{opacity:1;pointer-events:auto;transform:none}
+.pk .pk-jump:hover,.pk .pk-jump:focus-visible{background:var(--g)!important;color:#fff!important;outline:0}
+.pk-filters{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-radius:16px;background:rgba(240,243,250,.85);border:1px solid #e6e9f2;margin-bottom:18px}
+.pk-types{display:flex;flex-wrap:wrap;gap:4px;background:#fff;padding:4px;border-radius:999px;border:1px solid #e6e9f2}
+.pk .pk-ty{all:unset;cursor:pointer;padding:7px 14px;border-radius:999px;font-size:14px;font-weight:700;color:var(--mut)!important;background:transparent!important;transition:all .2s;white-space:nowrap}
+.pk .pk-ty:hover,.pk .pk-ty:focus-visible{color:var(--n)!important;background:rgba(201,162,74,.12)!important;outline:0}
+.pk .pk-ty.is-on{background:var(--g)!important;color:var(--nd)!important}
+.pk-selects{display:flex;gap:10px;flex-wrap:wrap}
+.pk-fs{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:800;color:var(--mut)}
+.pk-fs select{font:700 14px Assistant,sans-serif;color:var(--n);border:1px solid #d6dbea;border-radius:999px;padding:8px 14px;background:#fff;cursor:pointer;width:auto;min-width:150px}
+.pk-fs select:focus{outline:0;border-color:var(--g);box-shadow:0 0 0 3px rgba(201,162,74,.18)}
+.pk-fs select:disabled{opacity:.5;cursor:not-allowed}
+.pk-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;min-height:28px}
+.pk-count{font-size:15px;font-weight:700;color:var(--mut)}
+.pk-count b{color:var(--gd)}
+.pk .pk-resetall{all:unset;cursor:pointer;font-size:14px;font-weight:800;color:var(--gd)!important;background:transparent!important;text-decoration:underline}
+.pk .pk-resetall[hidden]{display:none}
+.pk-list{border-top:1px solid #e6e9f2;background:rgba(255,255,255,.72)}
+.pk-it{position:relative;border-bottom:1px solid #e6e9f2;transition:background .25s}
+.pk-it:before{content:"";position:absolute;top:10px;bottom:10px;right:-2px;width:3px;border-radius:3px;background:var(--g);transform:scaleY(0);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.pk-it:hover,.pk-it.open{background:linear-gradient(270deg,rgba(201,162,74,.10),rgba(201,162,74,.03) 60%,transparent)}
+.pk-it:hover:before,.pk-it.open:before{transform:scaleY(1)}
+.pk .pk-ih{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:52px 1fr auto;gap:18px;align-items:center;padding:18px 10px;background:transparent!important;color:inherit!important}
+.pk .pk-ih:focus-visible{outline:2px solid var(--g);outline-offset:-2px}
+.pk-ty-ic{width:52px;height:52px;border-radius:14px;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--n)}
+.pk-ty-ic svg{width:21px;height:21px}
+.pk-ty-ic small{font-size:10px;font-weight:800;color:var(--gd);line-height:1}
+.pk-t{display:block;font:800 18.5px/1.35 Assistant,sans-serif;color:var(--n);transition:color .2s}
+.pk-it:hover .pk-t{color:#8c6b1f}
+.pk-badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.pk-bd{font-size:12.5px;font-weight:800;padding:2px 10px;border-radius:999px;background:var(--bg);color:var(--n)}
+.pk-bd.dom{background:var(--n);color:#fff}
+.pk-bd.typ{background:rgba(201,162,74,.16);color:#8c6b1f}
+.pk-bd.new{background:#e8f3ec;color:#2f7a4c}
+.pk-meta{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px;font-size:13.5px;font-weight:600;color:#6b7194}
+.pk-meta span{display:inline-flex;align-items:center;gap:5px}
+.pk-meta svg{width:14px;height:14px;color:var(--gd)}
+.pk-meta b{color:var(--n);font-weight:800}
+.pk-chev{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--n);border:1px solid #dfe3ef;transition:transform .3s,background .2s,border-color .2s}
+.pk-chev svg{width:17px;height:17px}
+.pk-it:hover .pk-chev{border-color:var(--g);color:var(--gd)}
+.pk-it.open .pk-chev{transform:rotate(180deg);background:var(--n);color:var(--gl);border-color:var(--n)}
+.pk-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.pk-it.open .pk-body{grid-template-rows:1fr}
+.pk-body>div{overflow:hidden}
+.pk-bi{padding:0 10px 22px;margin-right:70px}
+.pk-sum{font-size:16px;font-weight:600;line-height:1.65;color:#3c4566;margin:0 0 10px!important}
+.pk-snip{font-size:14px;font-weight:600;color:#5b6283;background:#fff;border:1px solid #eceff6;border-right:3px solid var(--g);border-radius:8px;padding:8px 12px;margin:0 0 14px!important}
+.pk-snip:before{content:"נמצא בתוכן: ";font-weight:800;color:var(--gd)}
+.pk-tgs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.pk-tg{font-size:13px;font-weight:700;color:#8c6b1f;background:rgba(201,162,74,.12);padding:2px 10px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
+.pk-tg:hover,.pk-tg:focus-visible{background:var(--g);color:#fff;outline:0}
+.pk-acts{display:flex;gap:8px;flex-wrap:wrap}
+.pk-btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 22px;border-radius:999px;font:700 15px Assistant,sans-serif;text-decoration:none!important;transition:all .2s;border:1px solid transparent;white-space:nowrap}
+.pk-btn svg{width:17px;height:17px}
+.pk-btn.pri{background:var(--n);color:#fff!important}.pk-btn.pri:hover{background:var(--nd)}
+.pk-btn.sec{border-color:var(--g);color:var(--n)!important}.pk-btn.sec:hover{background:var(--g);color:#fff!important}
+.pk-btn.wa{background:var(--g);color:var(--nd)!important;height:54px;padding:0 28px;font-size:16px;font-weight:800;box-shadow:0 14px 30px -12px rgba(201,162,74,.55)}.pk-btn.wa:hover{background:var(--gl)}.pk-btn.wa svg{width:22px;height:22px}
+.pk mark{background:rgba(201,162,74,.3);color:inherit;border-radius:3px;padding:0 2px}
+.pk-empty{display:flex;flex-direction:column;align-items:center;gap:12px;padding:50px 10px;text-align:center}
+.pk-empty[hidden]{display:none!important}
+.pk-empty b{font-size:18px}
+.pk .pk-reset{all:unset;cursor:pointer;color:var(--gd)!important;font-weight:700;text-decoration:underline;background:transparent!important}
+.pk-note{text-align:center;margin:28px 0 0!important;font-size:13px;font-weight:600;color:#8a90ad}
+.pk-help{background:var(--bg);padding:56px 0}
+.pk-help-in{display:flex;align-items:center;gap:24px;background:linear-gradient(120deg,#0F1C3C,#1b2557);border-radius:22px;padding:32px 38px;color:#fff}
+.pk-help-tx{flex:1}
+.pk-help-tx h3{font:900 26px "Frank Ruhl Libre",serif!important;color:#fff!important;margin:0 0 6px!important}
+.pk-help-tx p{margin:0!important;color:#c6cce3;font-weight:600;font-size:16px}
+.pk .pk-top{position:fixed;left:24px;bottom:24px;width:46px;height:46px;border-radius:50%;border:1px solid var(--g);background:rgba(15,28,60,.92)!important;color:var(--gl)!important;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,background .2s;z-index:9980;padding:0}
+.pk .pk-top.show{opacity:1;pointer-events:auto}
+.pk .pk-top:hover{background:var(--g)!important;color:#fff!important}
+.pk-top svg{width:20px;height:20px}
+@media(prefers-reduced-motion:reduce){.pk-rings,.pk-doc{animation:none}}
+@media(max-width:1100px){.pk-hero-vis{display:none}}
+@media(max-width:1024px){.pk-fgrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:767px){
+ .pk-wrap{padding:0 16px}
+ .pk-hero{padding:104px 0 40px}
+ .pk-sub{font-size:17px}
+ .pk-search{height:56px;padding:0 18px}.pk-search input{font-size:15px}
+ .pk-rings{width:460px;left:-220px}
+ .pk-folders{padding:40px 0 10px}.pk-h2{font-size:30px}
+ .pk-fgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -16px;padding:4px 16px 14px;scrollbar-width:none}
+ .pk-fgrid::-webkit-scrollbar{display:none}
+ .pk .pk-f{flex:0 0 72%;scroll-snap-align:start}
+ .pk-bar{margin:0 -16px 8px;padding:10px 16px;gap:8px}
+ .pk .pk-jump{width:40px;height:40px}
+ .pk-filters{flex-direction:column;align-items:stretch;padding:12px}
+ .pk-types{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
+ .pk-selects{display:grid;grid-template-columns:1fr 1fr}
+ .pk-fs{flex-direction:column;align-items:stretch;gap:4px}.pk-fs select{min-width:0;width:100%}
+ .pk .pk-ih{grid-template-columns:44px 1fr auto;gap:12px;padding:16px 4px}
+ .pk-ty-ic{width:44px;height:44px}
+ .pk-bi{margin-right:0;padding:0 4px 20px}
+ .pk-acts .pk-btn{flex:1;justify-content:center}
+ .pk-help-in{flex-direction:column;text-align:center;padding:28px 20px;margin:0 16px}
+ .pk .pk-top{left:14px;bottom:14px}
+}
+
+.hu{position:fixed;z-index:9995;top:calc(var(--wp-admin--admin-bar--height,0px) + 10px);left:18px;font-family:Assistant,sans-serif;text-align:right}
+.hu svg{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.hu .hu-chip{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:6px;height:44px;padding:3px 3px 3px 10px;border-radius:999px;background:rgba(15,28,60,.88)!important;border:1px solid rgba(201,162,74,.45);box-shadow:0 10px 24px -12px rgba(0,0,0,.6);transition:border-color .2s,transform .2s;color:#e2c27a!important}
+.hu .hu-chip:hover,.hu .hu-chip:focus-visible,.hu .hu-chip[aria-expanded="true"]{border-color:#c9a24a;background:rgba(15,28,60,.96)!important;outline:0}
+.hu .hu-chip:focus-visible{box-shadow:0 0 0 3px rgba(201,162,74,.45)}
+.hu-av{position:relative;width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#38bdf8,#0ea5e9);color:#0F1C3C;display:flex;align-items:center;justify-content:center;font:900 17px "Frank Ruhl Libre",serif;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.hu-dot{position:absolute;bottom:-1px;left:-1px;width:11px;height:11px;border-radius:50%;background:#22c55e;border:2px solid #0F1C3C}
+.hu-car{width:15px;height:15px;transition:transform .25s}
+.hu .hu-chip[aria-expanded="true"] .hu-car{transform:rotate(180deg)}
+.hu-pan{position:absolute;top:54px;left:0;width:370px;max-width:calc(100vw - 24px);border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -20px rgba(15,28,60,.55),0 0 0 1px rgba(27,37,87,.08);transform-origin:top left;animation:huIn .22s cubic-bezier(.2,.8,.2,1)}
+.hu-pan[hidden]{display:none}
+@keyframes huIn{from{opacity:0;transform:translateY(-6px) scale(.98)}to{opacity:1;transform:none}}
+.hu-head{background:radial-gradient(400px 200px at 100% 0,#24356f,transparent 70%),linear-gradient(135deg,#0F1C3C,#1b2557);padding:16px 18px 18px;color:#fff}
+.hu-hrow{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.hu-on{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:800;color:#4ade80;background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.45);padding:4px 12px;border-radius:999px}
+.hu-on i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.25)}
+.hu-pro{font-size:12px;font-weight:800;letter-spacing:.08em;color:#9aa3c7;direction:rtl}
+.hu-who{display:flex;align-items:center;gap:14px}
+.hu-big{width:58px;height:58px;flex:none;border-radius:50%;background:linear-gradient(135deg,#38bdf8,#0ea5e9);color:#0F1C3C;display:flex;align-items:center;justify-content:center;font:900 26px "Frank Ruhl Libre",serif;box-shadow:0 0 0 3px rgba(255,255,255,.15)}
+.hu-name{display:block;font:900 22px/1.2 "Frank Ruhl Libre",serif;color:#fff}
+.hu-role{display:flex;align-items:center;gap:6px;margin-top:4px;font-size:14px;font-weight:700;color:#e2c27a}
+.hu-role svg{width:15px;height:15px}
+.hu-body{padding:16px 16px 14px}
+.hu-lrow{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.hu-lrow label{font-size:14px;font-weight:800;color:#1b2557}
+.hu-map{font-size:13px;font-weight:800;color:#0ea5e9!important;text-decoration:none!important}
+.hu-map:hover{text-decoration:underline!important}
+.hu-sel{position:relative}
+.hu-sel select{width:100%;appearance:none;-webkit-appearance:none;font:800 15px Assistant,sans-serif;color:#1b2557;background:#fff;border:1.5px solid #d6dbea;border-radius:12px;padding:11px 14px 11px 40px;cursor:pointer;transition:border-color .2s;direction:rtl}
+.hu-sel select:focus{outline:0;border-color:#c9a24a;box-shadow:0 0 0 3px rgba(201,162,74,.18)}
+.hu-sel svg{position:absolute;left:14px;top:50%;margin-top:-8px;width:16px;height:16px;color:#1b2557;pointer-events:none}
+.hu-desc{margin:8px 2px 14px!important;font-size:13px;font-weight:600;color:#6b7194}
+.hu-items{display:flex;flex-direction:column;gap:8px}
+.hu-it{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;border:1px solid #e6e9f2;background:#fff;text-decoration:none!important;color:#1b2557!important;font-weight:800;font-size:15px;transition:transform .2s,box-shadow .2s,border-color .2s,background .2s}
+.hu-it svg.ic{width:20px;height:20px;flex:none;color:#6b7194}
+.hu-it .lb{flex:1}
+.hu-it .go{font-size:13px;font-weight:800;color:#8a90ad;display:inline-flex;align-items:center;gap:4px}
+.hu-it:hover{transform:translateX(-3px);border-color:#c9a24a;box-shadow:0 10px 20px -14px rgba(27,37,87,.4)}
+.hu-it.red{background:#fff1f2;border-color:#fecdd3;color:#be123c!important}.hu-it.red svg.ic,.hu-it.red .go{color:#e11d48}
+.hu-it.red:hover{border-color:#fb7185}
+.hu-it.gold{background:#fffaeb;border-color:#f3d98b;color:#8c6b1f!important}.hu-it.gold svg.ic,.hu-it.gold .go{color:#b8902f}
+.hu-it.lock{opacity:.5;pointer-events:none;background:#f7f8fb;border-style:dashed}
+.hu-it.lock .go{color:#8a90ad}
+.hrc-nav{padding-left:max(96px,calc((100vw - 1140px)/2))!important}
+@media(max-width:767px){.hu{top:calc(var(--wp-admin--admin-bar--height,0px) + 8px);left:10px}.hu .hu-chip{height:40px}.hu-av{width:32px;height:32px;font-size:15px}.hu-car{display:none}.hu .hu-chip{padding:3px}.hrc-nav{padding-left:58px!important}.hu-pan{width:calc(100vw - 20px);top:48px}}
+@media(prefers-reduced-motion:reduce){.hu-pan{animation:none}}
+
+.mk .pk-filters{justify-content:space-between}
+.mk-own{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:7px 16px;border-radius:999px;background:rgba(201,162,74,.12);border:1px solid rgba(201,162,74,.4);font-size:14px;font-weight:700;color:#e8ddc0}
+.mk-own b{color:#e2c27a}.mk-own svg{width:16px;height:16px;color:#e2c27a}
+.mk-box{position:absolute;left:max(60px,calc((100vw - 1040px)/2 - 30px));top:50%;margin-top:-120px;width:260px;height:240px;pointer-events:none;animation:mkFloat 7s ease-in-out infinite}
+@keyframes mkFloat{50%{transform:translateY(-8px)}}
+.mk-body{position:absolute;left:20px;right:20px;bottom:0;height:130px;border-radius:14px;background:linear-gradient(160deg,#2a3c7a,#1b2557 60%,#121f48);box-shadow:0 30px 50px -20px rgba(0,0,0,.65),inset 0 0 0 1px rgba(201,162,74,.35)}
+.mk-body i{position:absolute;top:0;bottom:0;left:50%;width:26px;margin-left:-13px;background:linear-gradient(90deg,#b8902f,#e2c27a,#b8902f)}
+.mk-lid{position:absolute;left:8px;right:8px;bottom:118px;height:30px;border-radius:10px;background:linear-gradient(160deg,#33468a,#1f2c63);box-shadow:inset 0 0 0 1px rgba(201,162,74,.4);transform:rotate(-6deg);transform-origin:left bottom}
+.mk-lid:after{content:"";position:absolute;top:0;bottom:0;left:50%;width:26px;margin-left:-13px;background:linear-gradient(90deg,#b8902f,#e2c27a,#b8902f)}
+.mk-card{position:absolute;bottom:90px;width:120px;height:150px;border-radius:12px;background:#F5F7FC;box-shadow:0 14px 30px -14px rgba(0,0,0,.6);border-top:4px solid #c9a24a}
+.mk-card.c1{left:50px;transform:rotate(-8deg)}
+.mk-card.c2{left:100px;transform:rotate(7deg);background:#e3e8f4}
+.mk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.mk-k{display:flex;flex-direction:column;border-radius:20px;background:#fff;border:1px solid rgba(27,37,87,.08);box-shadow:0 18px 36px -28px rgba(27,37,87,.45);overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.mk-k:hover{transform:translateY(-4px);border-color:rgba(201,162,74,.6);box-shadow:0 28px 48px -26px rgba(27,37,87,.5)}
+.mk-cv{position:relative;height:118px;padding:16px 18px;background:radial-gradient(260px 140px at 100% 0,#2c3f80,transparent 70%),linear-gradient(135deg,#0F1C3C,#1b2557);color:#fff;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.mk-cv:after{content:"";position:absolute;left:-30px;bottom:-40px;width:150px;height:150px;border-radius:50%;border:1px solid rgba(201,162,74,.3);box-shadow:0 0 0 18px rgba(201,162,74,.06)}
+.mk-cv-top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}
+.mk-dom{font-size:12.5px;font-weight:800;padding:3px 11px;border-radius:999px;background:rgba(201,162,74,.18);color:#e2c27a}
+.mk-new{font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;background:#e8f3ec;color:#2f7a4c}
+.mk-ic{position:relative;z-index:1;width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(201,162,74,.45);display:flex;align-items:center;justify-content:center;color:#e2c27a}
+.mk-ic svg{width:24px;height:24px}
+.mk-kb{padding:18px 18px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.mk-sub{font-size:13px;font-weight:800;color:#b8902f}
+.mk-t{font:900 20px/1.25 "Frank Ruhl Libre",serif;color:#1b2557;margin:0!important}
+.mk-d{font-size:14.5px;font-weight:600;line-height:1.55;color:#5b6283;margin:0!important}
+.mk-inc{display:flex;flex-wrap:wrap;gap:6px}
+.mk-inc span{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:800;color:#1b2557;background:#F0F3FA;padding:4px 10px;border-radius:999px}
+.mk-inc svg{width:14px;height:14px;color:#b8902f}
+.mk-meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;font-weight:600;color:#8a90ad;border-top:1px dashed #e3e7f1;padding-top:10px;margin-top:auto}
+.mk-meta b{color:#1b2557}
+.mk-acts{display:flex;gap:8px}
+.mk .mk-acts .pk-btn{flex:1;justify-content:center;height:42px;padding:0 14px;font-size:14.5px}
+.mk .pk-btn.ghost{border-color:#d6dbea;color:#1b2557!important;background:#fff}
+.mk .pk-btn.ghost:hover{border-color:#c9a24a;background:#c9a24a;color:#fff!important}
+.mk-dlg{position:fixed;inset:0;z-index:99990}
+.mk-dlg[hidden]{display:none}
+.mk-ov{position:absolute;inset:0;background:rgba(10,18,40,.55);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);animation:mkFade .25s}
+@keyframes mkFade{from{opacity:0}}
+.mk-dr{position:absolute;top:var(--wp-admin--admin-bar--height,0px);bottom:0;left:0;width:min(520px,100vw);background:#fff;display:flex;flex-direction:column;box-shadow:30px 0 60px -20px rgba(0,0,0,.5);animation:mkIn .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes mkIn{from{transform:translateX(-40px);opacity:0}}
+.mk-dh{position:relative;padding:28px 28px 22px;background:radial-gradient(400px 220px at 100% 0,#2c3f80,transparent 70%),linear-gradient(135deg,#0F1C3C,#1b2557);color:#fff}
+.mk .mk-x{all:unset;position:absolute;top:16px;left:16px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.1)!important;color:#fff!important;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:14px;transition:background .2s}
+.mk .mk-x:hover,.mk .mk-x:focus-visible{background:#c9a24a!important;color:#0F1C3C!important;outline:0}
+.mk-dh-eb{font-size:13px;font-weight:800;color:#e2c27a;letter-spacing:.04em}
+.mk-dh-t{font:900 28px/1.2 "Frank Ruhl Libre",serif!important;color:#fff!important;margin:6px 0 8px!important}
+.mk-dh-d{margin:0 0 12px!important;font-size:15px;font-weight:600;color:#c6cce3;line-height:1.6}
+.mk-dh-meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.mk-dh-meta span{font-size:12.5px;font-weight:800;padding:3px 11px;border-radius:999px;background:rgba(255,255,255,.08);color:#d9deec}
+.mk .mk-zip{background:#c9a24a;color:#0F1C3C!important;height:48px;font-weight:800}
+.mk .mk-zip:hover{background:#e2c27a}
+.mk-files{flex:1;overflow-y:auto;padding:20px 24px}
+.mk-g{margin-bottom:20px}
+.mk-gt{display:flex;align-items:center;gap:8px;font:900 17px "Frank Ruhl Libre",serif;color:#1b2557;margin-bottom:10px}
+.mk-gt svg{width:18px;height:18px;color:#b8902f}
+.mk-gt i{font:800 12px Assistant,sans-serif;font-style:normal;color:#8a90ad;background:#F0F3FA;padding:2px 8px;border-radius:999px}
+.mk-f{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:12px;border:1px solid #e6e9f2;margin-bottom:8px;transition:border-color .2s,background .2s}
+.mk-f:hover{border-color:rgba(201,162,74,.6);background:rgba(201,162,74,.05)}
+.mk-ext{width:44px;height:44px;flex:none;border-radius:10px;display:flex;align-items:center;justify-content:center;font:900 11px Assistant,sans-serif;letter-spacing:.04em;color:#fff;background:#1b2557}
+.mk-ext.pptx{background:#c2410c}.mk-ext.pdf{background:#b91c1c}.mk-ext.docx{background:#1d4ed8}.mk-ext.mp4{background:#7c3aed}.mk-ext.xlsx{background:#15803d}
+.mk-fn{flex:1;min-width:0}
+.mk-fn b{display:block;font-size:15px;font-weight:800;color:#1b2557;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mk-fn small{font-size:12.5px;font-weight:600;color:#8a90ad}
+.mk-fa{display:flex;gap:4px}
+.mk-fa a{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#1b2557!important;border:1px solid #dfe3ef;transition:all .2s}
+.mk-fa a:hover,.mk-fa a:focus-visible{background:#c9a24a;border-color:#c9a24a;color:#fff!important;outline:0}
+.mk-fa svg{width:16px;height:16px}
+.mk-df{display:flex;align-items:center;gap:8px;padding:14px 24px;border-top:1px solid #e6e9f2;font-size:13px;font-weight:700;color:#6b7194;background:#fafbfe}
+.mk-df svg{width:16px;height:16px;color:#b8902f}
+@media(max-width:1100px){.mk-box{display:none}}
+@media(max-width:1024px){.mk-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:767px){.mk-grid{grid-template-columns:1fr}.mk-dr{width:100vw}.mk-dh{padding:24px 18px 18px}.mk-files{padding:16px}.mk-dh-t{font-size:24px}}
+@media(prefers-reduced-motion:reduce){.mk-box,.mk-dr,.mk-ov{animation:none}}
+
+.as .pk-h1{line-height:1.05!important}
+.as-mon{position:absolute;left:max(50px,calc((100vw - 1040px)/2 - 40px));top:50%;margin-top:-120px;width:270px;padding:16px 18px 18px;border-radius:20px;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.03));border:1px solid rgba(201,162,74,.35);box-shadow:0 30px 60px -30px rgba(0,0,0,.7);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);pointer-events:none}
+.as-mon-h{display:flex;gap:6px;margin-bottom:10px}.as-mon-h i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.25)}
+.as-mon svg{width:100%;height:60px;margin-bottom:8px}
+.as-mon svg path{stroke-dasharray:420;stroke-dashoffset:420;animation:asLine 3.2s ease-in-out infinite}
+@keyframes asLine{0%{stroke-dashoffset:420}60%,100%{stroke-dashoffset:0}}
+.as-mon-r{display:flex;align-items:center;gap:10px;margin-top:9px}.as-mon-r b{width:10px;height:10px;border-radius:50%;flex:none}.as-mon-r s{height:7px;border-radius:4px;background:rgba(255,255,255,.18);flex:1}
+.as-mon-r b.g{background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18)}.as-mon-r b.a{background:#f59e0b;box-shadow:0 0 0 4px rgba(245,158,11,.18)}.as-mon-r b.r{background:#ef4444;box-shadow:0 0 0 4px rgba(239,68,68,.2);animation:asPulse 1.6s ease-in-out infinite}
+@keyframes asPulse{50%{box-shadow:0 0 0 8px rgba(239,68,68,0)}}
+.as-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.as-stat{display:inline-flex;align-items:center;gap:10px;padding:9px 16px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.as-stat b{font:900 24px/1 "Frank Ruhl Libre",serif;color:#fff}
+.as-stat span{font-size:13px;font-weight:700;color:#c6cce3}
+.as-stat i{width:10px;height:10px;border-radius:50%}
+.as-note-s{background:#fff;padding:30px 0 0}
+.as-own2{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:7px 16px;border-radius:999px;background:rgba(201,162,74,.12);border:1px solid rgba(201,162,74,.4);font-size:14px;font-weight:700;color:#e8ddc0}.as-own2 b{color:#e2c27a}.as-own2 svg{width:16px;height:16px;color:#e2c27a}
+.as-up{margin-top:0!important}
+.as-note{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;padding:16px 20px;border-radius:16px;background:linear-gradient(90deg,rgba(201,162,74,.12),rgba(201,162,74,.04));border:1px solid rgba(201,162,74,.45)}
+.as-note-ic{width:38px;height:38px;flex:none;border-radius:50%;background:#c9a24a;color:#0F1C3C;display:flex;align-items:center;justify-content:center}.as-note-ic svg{width:20px;height:20px;stroke-width:2.2}
+.as-note-tx{flex:1;min-width:240px;font-size:15px;font-weight:600;color:#3c4566;line-height:1.55}.as-note-tx b{color:#1b2557}
+.as-note-a{font-size:14px;font-weight:800;color:#8c6b1f!important;text-decoration:none!important;white-space:nowrap;border-bottom:1px solid #c9a24a}
+.as-note-a:hover{color:#1b2557!important}
+.as-own{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#6b7194;white-space:nowrap}.as-own b{color:#1b2557}.as-own svg{width:15px;height:15px;color:#b8902f}
+.as-up{margin-top:20px}
+.as-up-h{display:flex;align-items:center;gap:8px;font:900 20px "Frank Ruhl Libre",serif;color:#1b2557;margin-bottom:12px}
+.as-up-h i{width:9px;height:9px;border-radius:50%;background:#f59e0b;box-shadow:0 0 0 4px rgba(245,158,11,.2)}
+.as-up-g{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.as .as-uc{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:16px;background:#fff!important;border:1px solid #e6e9f2;border-right:4px solid #f59e0b;box-shadow:0 16px 30px -24px rgba(27,37,87,.45);transition:transform .2s,box-shadow .2s;color:#1b2557!important}
+.as .as-uc:hover,.as .as-uc:focus-visible{transform:translateY(-3px);box-shadow:0 22px 36px -22px rgba(27,37,87,.5);outline:0}
+.as-cal{width:56px;flex:none;text-align:center;border-radius:12px;overflow:hidden;border:1px solid #e6e9f2}
+.as-cal small{display:block;background:#1b2557;color:#e2c27a;font-size:11px;font-weight:800;padding:3px 0}
+.as-cal b{display:block;font:900 24px/1.3 "Frank Ruhl Libre",serif;color:#1b2557}
+.as-uc-t{display:block;font-size:16px;font-weight:800}
+.as-uc-m{display:block;font-size:13px;font-weight:600;color:#6b7194;margin-top:3px}
+.as-filters{flex-direction:column;align-items:stretch}
+.as-filters>.pk-types,.as-filters>.pk-selects{align-self:flex-start}
+.as-filters .pk-types+.pk-selects{margin-top:-2px}
+.as-fr{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+.as-dates{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:12px;border-top:1px dashed #dfe3ef}
+.as-dl{font-size:13px;font-weight:800;color:#6b7194}
+.as-pre{display:flex;gap:4px;background:#fff;padding:4px;border-radius:999px;border:1px solid #e6e9f2}
+.as .as-pre button{all:unset;cursor:pointer;padding:6px 12px;border-radius:999px;font-size:13.5px;font-weight:700;color:#6b7194!important;background:transparent!important;transition:all .2s}
+.as .as-pre button:hover,.as .as-pre button:focus-visible{color:#1b2557!important;background:rgba(201,162,74,.12)!important;outline:0}
+.as .as-pre button.is-on{background:#1b2557!important;color:#fff!important}
+.as-di{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:#6b7194}
+.as-di input{font:700 14px Assistant,sans-serif;color:#1b2557;border:1px solid #d6dbea;border-radius:999px;padding:7px 12px;background:#fff;width:auto}
+.as-di input:focus{outline:0;border-color:#c9a24a;box-shadow:0 0 0 3px rgba(201,162,74,.18)}
+.as-list{display:flex;flex-direction:column;gap:12px}
+.as-it{position:relative;border-radius:16px;background:#fff;border:1px solid #e6e9f2;box-shadow:0 14px 28px -26px rgba(27,37,87,.45);overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.as-it:hover,.as-it.open{border-color:rgba(201,162,74,.6);box-shadow:0 22px 40px -28px rgba(27,37,87,.55)}
+.as-it:before{content:"";position:absolute;top:0;bottom:0;right:0;width:4px;background:var(--sc,#22c55e)}
+.as .as-ih{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto auto;gap:16px;align-items:center;padding:16px 20px 16px 16px;background:transparent!important;color:inherit!important}
+.as .as-ih:focus-visible{outline:2px solid #c9a24a;outline-offset:-2px}
+.as-kind{width:50px;height:50px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:10.5px;font-weight:800}
+.as-kind svg{width:21px;height:21px}
+.as-kind.fault{background:#fef2f2;color:#b91c1c}.as-kind.outage{background:#fff7ed;color:#c2410c}
+.as-t{display:block;font:800 17.5px/1.35 Assistant,sans-serif;color:#1b2557}
+.as-it:hover .as-t{color:#8c6b1f}
+.as-bd{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.as-bd span{font-size:12.5px;font-weight:800;padding:2px 10px;border-radius:999px;background:#F0F3FA;color:#1b2557}
+.as-bd .sys{background:#1b2557;color:#fff}
+.as-bd .no{background:rgba(201,162,74,.14);color:#8c6b1f;unicode-bidi:plaintext}
+.as-when{text-align:left;font-size:13px;font-weight:700;color:#6b7194;white-space:nowrap}
+.as-when b{display:block;font-size:14.5px;color:#1b2557}
+.as-st-b{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;padding:4px 11px;border-radius:999px;white-space:nowrap}
+.as-st-b i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.as-st-b.active{background:#fef2f2;color:#b91c1c}.as-st-b.active i{animation:asPulse 1.6s infinite;box-shadow:0 0 0 0 rgba(239,68,68,.4)}
+.as-st-b.planned{background:#fff7ed;color:#c2410c}.as-st-b.done{background:#ecfdf3;color:#15803d}
+.as-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.as-it.open .as-body{grid-template-rows:1fr}
+.as-body>div{overflow:hidden}
+.as-bi{padding:0 20px 20px 16px;margin-right:66px}
+.as-grid2{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.as-grid2 div{background:#F0F3FA;border-radius:10px;padding:8px 12px}
+.as-grid2 span{display:block;font-size:12px;font-weight:700;color:#6b7194}.as-grid2 b{display:block;font-size:14px;color:#1b2557}
+.as-d{font-size:15px;font-weight:600;line-height:1.6;color:#3c4566;margin:0 0 10px!important}
+.as-g{font-size:14px;font-weight:600;color:#3c4566;background:#fffaeb;border:1px solid #f3d98b;border-radius:10px;padding:9px 12px;margin:0 0 14px!important}
+.as-g:before{content:"הנחיה למשתמשים: ";font-weight:800;color:#8c6b1f}
+.as .as-acts{display:flex;gap:8px;flex-wrap:wrap}
+@media(max-width:1100px){.as-mon{display:none}}
+@media(max-width:900px){.as-up-g{grid-template-columns:1fr}.as-grid2{grid-template-columns:1fr 1fr}}
+@media(max-width:767px){.as .as-ih{grid-template-columns:auto 1fr;gap:12px;padding:14px}.as-when{grid-column:2;text-align:right}.as-when b{display:inline;margin-left:6px}.as-st-b{grid-column:2;justify-self:start}.as-bi{margin-right:0;padding:0 14px 16px}.as-note{padding:14px}.as-dates{gap:8px}.as-di{flex:1}.as-di input{flex:1;min-width:0}}
+@media(prefers-reduced-motion:reduce){.as-mon svg path,.as-mon-r b.r,.as-st-b.active i{animation:none;stroke-dashoffset:0}}
+
+.tk-vis{position:absolute;left:max(60px,calc((100vw - 1040px)/2 - 30px));top:50%;margin-top:-120px;width:260px;height:250px;pointer-events:none}
+.tk-card{position:absolute;top:30px;left:40px;width:190px;height:200px;border-radius:18px;background:#F5F7FC;box-shadow:0 30px 50px -20px rgba(0,0,0,.6)}
+.tk-card.k3{background:#9aa6c9;opacity:.5;transform:rotate(-12deg) translate(-36px,12px)}
+.tk-card.k2{background:#cfd6ea;opacity:.85;transform:rotate(-5deg) translate(-16px,4px)}
+.tk-card.k1{transform:rotate(4deg);padding:24px 22px;display:flex;flex-direction:column;gap:11px;border-top:4px solid #c9a24a}
+.tk-card s{display:block;height:7px;border-radius:4px;background:#d6dcec}.tk-card s.sh{width:65%}
+.tk-bulb{width:54px;height:54px;border-radius:16px;background:#1b2557;color:#e2c27a;display:flex;align-items:center;justify-content:center;margin-bottom:6px;box-shadow:0 0 0 6px rgba(201,162,74,.15)}
+.tk-bulb svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tk-efforts-h{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tk .tk-eh{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.14);color:#e8ecf7!important;font-size:14px;font-weight:700;transition:all .2s}
+.tk .tk-eh b{font-weight:900;color:#e2c27a}
+.tk .tk-eh:hover,.tk .tk-eh:focus-visible{background:rgba(201,162,74,.18)!important;border-color:#c9a24a;outline:0}
+.tk-lessons-s{background:#fff;padding:56px 0 18px;position:relative}
+.tk-lh{margin-bottom:20px}
+.tk-lessons{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tk .tk-ls{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;flex-direction:column;gap:12px;padding:22px 22px 18px;border-radius:18px;background:#F5F7FC!important;border:1px solid rgba(27,37,87,.06);color:#1b2557!important;transition:transform .25s,box-shadow .25s,border-color .25s;text-align:right}
+.tk .tk-ls:hover,.tk .tk-ls:focus-visible{transform:translateY(-4px);border-color:rgba(201,162,74,.6);box-shadow:0 24px 40px -26px rgba(27,37,87,.5);outline:0}
+.tk-ls-q{font:900 44px/0.6 "Frank Ruhl Libre",serif;color:#c9a24a;height:22px}
+.tk-ls-t{font:800 17px/1.5 Assistant,sans-serif;color:#1b2557}
+.tk-ls-f{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;font-weight:700;color:#8a90ad;border-top:1px dashed #dfe3ef;padding-top:10px}
+.tk-ls-f i{font-style:normal;color:#b8902f}
+.tk-ef{font-size:12.5px;font-weight:800;padding:2px 10px;border-radius:999px;background:#1b2557;color:#fff}
+.tk-sel{width:100%;display:grid!important;grid-template-columns:repeat(3,1fr);gap:10px}
+.tk-sel .pk-fs select{width:100%;min-width:0}
+.tk-list{display:flex;flex-direction:column;gap:12px}
+.tk-it{position:relative;border-radius:18px;background:#fff;border:1px solid #e6e9f2;box-shadow:0 14px 28px -26px rgba(27,37,87,.45);overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.tk-it:before{content:"";position:absolute;top:0;bottom:0;right:0;width:4px;background:#c9a24a;transform:scaleY(0);transform-origin:top;transition:transform .3s}
+.tk-it:hover,.tk-it.open{border-color:rgba(201,162,74,.6);box-shadow:0 22px 40px -28px rgba(27,37,87,.55)}
+.tk-it:hover:before,.tk-it.open:before{transform:scaleY(1)}
+.tk .tk-ih{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto auto;gap:16px;align-items:center;padding:18px 20px 18px 16px;background:transparent!important;color:inherit!important}
+.tk .tk-ih:focus-visible{outline:2px solid #c9a24a;outline-offset:-2px}
+.tk-ic{width:50px;height:50px;border-radius:14px;background:#F0F3FA;color:#1b2557;display:flex;align-items:center;justify-content:center}
+.tk-ic svg{width:23px;height:23px}
+.tk-t{display:block;font:800 18px/1.35 Assistant,sans-serif;color:#1b2557}
+.tk-it:hover .tk-t{color:#8c6b1f}
+.tk-bd{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tk-bd span{font-size:12.5px;font-weight:800;padding:2px 10px;border-radius:999px;background:#F0F3FA;color:#1b2557}
+.tk-bd .ef{background:#1b2557;color:#fff}.tk-bd .tp{background:rgba(201,162,74,.14);color:#8c6b1f}
+.tk-dt{font-size:13px;font-weight:700;color:#6b7194;white-space:nowrap;text-align:left}
+.tk-dt b{display:block;font-size:14.5px;color:#1b2557}
+.tk-nl{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:800;color:#8c6b1f;background:rgba(201,162,74,.14);padding:4px 11px;border-radius:999px;white-space:nowrap}
+.tk-nl svg{width:14px;height:14px}
+.tk-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.tk-it.open .tk-body{grid-template-rows:1fr}
+.tk-body>div{overflow:hidden}
+.tk-bi{padding:0 20px 22px 16px;margin-right:66px}
+.tk-bi h4{font:900 16px "Frank Ruhl Libre",serif!important;color:#1b2557!important;margin:0 0 8px!important}
+.tk-sum{font-size:15.5px;font-weight:600;line-height:1.65;color:#3c4566;margin:0 0 16px!important}
+.tk-ol{list-style:none;margin:0 0 16px!important;padding:0!important;display:flex;flex-direction:column;gap:8px;counter-reset:l}
+.tk-ol li{position:relative;padding:10px 14px 10px 14px;padding-right:46px;border-radius:12px;background:#fffaeb;border:1px solid #f3d98b;font-size:15px;font-weight:700;color:#3c4566;counter-increment:l;margin:0}
+.tk-ol li:before{content:counter(l);position:absolute;right:12px;top:50%;margin-top:-12px;width:24px;height:24px;border-radius:50%;background:#c9a24a;color:#0F1C3C;font:900 13px/24px "Frank Ruhl Libre",serif;text-align:center}
+.tk-files{display:flex;flex-direction:column;gap:8px;margin-bottom:4px}
+.tk-f{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;border:1px solid #e6e9f2;transition:border-color .2s}
+.tk-f:hover{border-color:rgba(201,162,74,.6)}
+.tk-ext{width:42px;height:42px;flex:none;border-radius:10px;display:flex;align-items:center;justify-content:center;font:900 10.5px Assistant,sans-serif;color:#fff;background:#1b2557}
+.tk-ext.pdf{background:#b91c1c}.tk-ext.pptx{background:#c2410c}.tk-ext.docx{background:#1d4ed8}.tk-ext.xlsx{background:#15803d}
+.tk-fn{flex:1;min-width:0}.tk-fn b{display:block;font-size:14.5px;font-weight:800;color:#1b2557;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tk-fn small{font-size:12.5px;font-weight:600;color:#8a90ad}
+.tk-f a{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#1b2557!important;border:1px solid #dfe3ef;transition:all .2s}
+.tk-f a:hover,.tk-f a:focus-visible{background:#c9a24a;border-color:#c9a24a;color:#fff!important;outline:0}
+.tk-f a svg{width:16px;height:16px}
+.tk-meta2{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.tk-meta2 div{background:#F0F3FA;border-radius:10px;padding:8px 12px}.tk-meta2 span{display:block;font-size:12px;font-weight:700;color:#6b7194}.tk-meta2 b{display:block;font-size:14px;color:#1b2557}
+@media(max-width:1100px){.tk-vis{display:none}}
+@media(max-width:900px){.tk-lessons{grid-template-columns:1fr}.tk-meta2{grid-template-columns:1fr 1fr}}
+@media(max-width:767px){.tk-sel{grid-template-columns:1fr 1fr}.tk .tk-ih{grid-template-columns:auto 1fr;gap:12px;padding:14px}.tk-dt{grid-column:2;text-align:right}.tk-dt b{display:inline;margin-left:6px}.tk-nl{grid-column:2;justify-self:start}.tk-bi{margin-right:0;padding:0 14px 16px}.tk-lessons-s{padding:40px 0 10px}}
+
+.hrc-back{display:inline-flex;align-items:center;gap:8px;font-family:Assistant,sans-serif;font-size:15px;font-weight:800;color:#1b2557!important;text-decoration:none!important;border:1px solid rgba(27,37,87,.25);border-radius:999px;padding:8px 18px;margin:0 0 18px;transition:background .2s,border-color .2s}.hrc-back:hover{background:rgba(27,37,87,.06);border-color:#c9a24a}.hrc-back span{font-size:17px;line-height:1;transition:transform .2s}.hrc-back:hover span{transform:translateX(3px)}.hrc-back.is-dark{color:#fff!important;border-color:rgba(255,255,255,.3)}.hrc-back.is-dark:hover{background:rgba(255,255,255,.08);border-color:#e2c27a}@media(max-width:767px){.hrc-back.is-dark{margin-top:48px}}
+
+.elementor-widget-html:has(> #hlt-root){width:100%!important;align-self:stretch!important}
+.hlt [hidden]{display:none!important}
+.hlt{--navy:#1b2557;--ink:#0f1c3c;--gold:#c9a24a;--gold2:#e2c27a;--goldd:#b8902f;--muted:#4a5270;max-width:1100px;margin:0 auto;font-family:Assistant,sans-serif;color:var(--navy)}
+.hlt-head{text-align:center;margin-bottom:40px}
+.hlt-kicker{display:block;font-size:14px;font-weight:700;letter-spacing:.25em;color:var(--goldd);margin-bottom:8px}
+.hlt-h2{font-family:"Frank Ruhl Libre",serif;font-weight:900;font-size:clamp(36px,5vw,56px);line-height:1.05;margin:0;color:var(--navy)}
+.hlt-rule{width:120px;height:2px;margin:18px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.hlt-sheet{position:relative;max-width:860px;margin:0 auto;background:#fff;border-radius:6px;border-top:4px solid var(--gold);box-shadow:0 1px 0 #dce2ee,0 30px 60px -28px rgba(15,28,60,.45);padding:64px 72px 48px;scroll-margin-top:110px}
+.hlt-empty{text-align:center;padding:10px 0 18px}
+.hlt-seal{width:132px!important;height:132px!important;max-width:none!important;border-radius:50%!important;object-fit:cover;display:block;margin:0 auto 22px;box-shadow:0 10px 26px -10px rgba(15,28,60,.5)}
+.hlt-badge{display:inline-block;background:rgba(201,162,74,.12);color:var(--goldd);border:1px solid rgba(201,162,74,.5);padding:3px 14px;border-radius:999px;font-weight:700;font-size:13px}
+.hlt-title{font-family:"Frank Ruhl Libre",serif;font-weight:900;font-size:clamp(28px,3.4vw,40px);line-height:1.2;margin:14px 0 8px;color:var(--navy)}
+.hlt-from{font-size:17px;font-weight:700;color:var(--navy);margin:0 0 6px}.hlt-soon{font-size:19px;color:var(--muted);margin:0}
+.hlt-lhead{border-bottom:1px solid #e3e7f1;padding-bottom:22px;margin-bottom:30px}
+.hlt-meta{display:flex;align-items:center;gap:14px;font-size:15px;color:var(--muted)}
+.hlt-body{font-family:"Frank Ruhl Libre",serif;font-size:20px;line-height:1.9;color:#1f2747}
+.hlt-body p{margin:0 0 1.1em}
+.hlt-body h2,.hlt-body h3,.hlt-body h4{font-family:"Frank Ruhl Libre",serif;font-weight:900;color:var(--navy);line-height:1.3;margin:1.4em 0 .5em}
+.hlt-body img{max-width:100%;height:auto;border-radius:4px}
+.hlt-body figure{margin:1.4em 0}
+.hlt-body a{color:var(--goldd)}
+.hlt-body .wp-block-file object{width:100%;height:80vh;border:1px solid #e3e7f1;border-radius:4px}
+.hlt-body .wp-block-file__button{display:none}
+.hlt-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px;padding-top:24px;border-top:1px solid #e3e7f1}
+.hlt-btn{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff!important;font-weight:800;font-size:16px;padding:12px 24px;border-radius:999px;border:0;cursor:pointer;text-decoration:none!important;font-family:inherit;transition:background .2s}
+.hlt-btn:hover{background:var(--ink)}
+.hlt-btn svg{width:20px;height:20px}
+.hlt-btn-ghost{background:transparent;color:var(--navy)!important;border:1px solid #c9cfe0}
+.hlt-btn-ghost:hover{background:#f0f3fa}
+.hlt-more{max-width:860px;margin:64px auto 0}
+.hlt-h3{font-family:"Frank Ruhl Libre",serif;font-weight:900;font-size:30px;margin:0 0 20px;color:var(--navy)}
+.hlt-list{display:grid;gap:14px}
+.hlt-item{display:flex;align-items:center;gap:20px;width:100%;background:#fff;border:1px solid #dce2ee;border-radius:14px;padding:20px 24px;text-align:right;font-family:inherit;color:inherit;cursor:pointer;transition:border-color .2s,box-shadow .2s,transform .2s}
+.hlt-item:hover{border-color:var(--gold);box-shadow:0 14px 30px -18px rgba(27,37,87,.35);transform:translateY(-2px)}
+.hlt-item.is-on{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.hlt-num{flex:0 0 auto;width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--gold2);display:grid;place-items:center;font-family:"Frank Ruhl Libre",serif;font-weight:900;font-size:20px}
+.hlt-itext{flex:1;min-width:0}
+.hlt-idate{font-size:13px;color:var(--muted)}
+.hlt-ititle{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:21px;color:var(--navy);margin:2px 0 4px}
+.hlt-iex{font-size:15px;color:var(--muted);margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hlt-go{flex:0 0 auto;color:var(--goldd);font-weight:800;font-size:15px}
+.hlt-toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 20px;border-radius:999px;font-weight:700;z-index:9999;font-family:Assistant,sans-serif}
+@media (max-width:700px){.hlt-sheet{padding:40px 22px 30px}.hlt-body{font-size:18px}.hlt-go{display:none}.hlt-item{padding:16px}.hlt-num{width:44px;height:44px;font-size:17px}}
+@media print{body *{visibility:hidden}.hlt-sheet,.hlt-sheet *{visibility:visible}.hlt-sheet{position:absolute;top:0;left:0;right:0;box-shadow:none;border:0}.hlt-actions{display:none}}
+
