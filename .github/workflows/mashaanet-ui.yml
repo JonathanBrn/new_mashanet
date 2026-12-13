@@ -72,3 +72,38 @@ jobs:
           path: result/
           if-no-files-found: error
           retention-days: 7
+  save-build:
+    needs: ui
+    if: github.repository == 'JonathanBrn/new_mashanet' && github.ref == 'refs/heads/iis-ui-build-ef6ffa8'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          sparse-checkout: offline-ui
+      - uses: actions/download-artifact@v7
+        with:
+          name: Mashaanet-UI-ef6ffa8
+          path: offline-ui
+      - name: Save the compiled public UI only on this build branch
+        run: |
+          set -eu
+          cd offline-ui/UI
+          sha256sum --check --strict ../ui-hashes.txt
+          cd ../..
+          python3 - <<'PY'
+          import pathlib
+          root=pathlib.Path("offline-ui")
+          for f in root.rglob("*"):
+              if f.is_symlink() or f.name.startswith("."): raise ValueError("Unexpected file")
+              if not f.is_file(): continue
+              if f.name == 'ui-hashes.txt': continue
+              if f.suffix.lower() not in {'.html','.js','.css','.png','.jpg','.jpeg','.webp','.woff2','.svg','.txt',''}: raise ValueError(f.suffix)
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --force --sparse -- offline-ui/
+          git diff --cached --quiet || git commit -m "Save compiled frontend for offline installation (ef6ffa8)"
+          git push origin HEAD:refs/heads/iis-ui-build-ef6ffa8
