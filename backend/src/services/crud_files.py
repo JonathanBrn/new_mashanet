@@ -5,7 +5,7 @@ from pathlib import Path
 from fastapi import APIRouter, HTTPException, UploadFile, File, Form, Request
 from fastapi.responses import FileResponse
 from src.config import FILES_PATH, TABLES
-from src.services.auth import verify_permission, current_username
+from src.services.auth import verify_permission, current_username, CONTENT_RESOURCES
 from src.services.crud import db_fetch, db_create, db_update, db_delete
 from src.db.database import LOCK, get_db_connection
 
@@ -48,7 +48,26 @@ def safe_path(value):
     return path
 
 
+def validate_attachment_target(entity):
+    if entity is not None and (not isinstance(entity, str) or entity not in CONTENT_RESOURCES):
+        raise HTTPException(403, 'Permission denied')
+
+
 def save(file):
+    # Use only generated storage names and common document/image formats.
+    ext = Path(file.filename or '').suffix.lower()
+    signatures = {
+        '.pdf': b'%PDF-', '.png': b'\x89PNG\r\n\x1a\n', '.jpg': b'\xff\xd8\xff',
+        '.jpeg': b'\xff\xd8\xff', '.gif': b'GIF8', '.webp': b'RIFF',
+        '.docx': b'PK\x03\x04', '.xlsx': b'PK\x03\x04', '.pptx': b'PK\x03\x04',
+        '.doc': b'\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1', '.xls': b'\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1',
+        '.ppt': b'\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1', '.txt': b'',
+    }
+    header = file.file.read(16)
+    file.file.seek(0)
+    if (ext not in signatures or not header or not header.startswith(signatures[ext])
+            or (ext == '.webp' and header[8:12] != b'WEBP')):
+        raise HTTPException(415, 'Unsupported attachment type')
     FILES_PATH.mkdir(parents=True, exist_ok=True)
     name = uuid4().hex + Path(file.filename or '').suffix.lower()
     path = safe_path(name)
@@ -85,7 +104,7 @@ def get_file(file_uuid: str, request: Request, download: bool = False):
     if not path.is_file():
         raise HTTPException(404, 'File not found')
     ext = path.suffix.lower()
-    preview = not download and ext in ('.pdf', '.png', '.jpg', '.jpeg', '.webp', '.gif', '.svg', '.txt')
+    preview = not download and ext in ('.pdf', '.png', '.jpg', '.jpeg', '.webp', '.gif', '.txt')
     media_types = {
         '.pdf': 'application/pdf',
         '.png': 'image/png',
@@ -133,13 +152,13 @@ async def upload_file(
     user = current_username(request)
     verify_permission(user, 'post_file', 'documents')
     payload = parse(metadata)
-    name = save(file)
-
     target_entity = entity or payload.pop('entity', None)
     target_entity_uuid = entity_uuid or payload.pop('entity_uuid', None)
     if target_entity in ('documents_torah', 'documents_hadracha', 'documents_segal', 'documents_tachkirim'):
         target_entity = 'documents'
 
+    validate_attachment_target(target_entity)
+    name = save(file)
     # If associated with an existing entity, update its file_path
     if target_entity and target_entity_uuid and target_entity in TABLES:
         with get_db_connection() as conn:
@@ -191,6 +210,7 @@ def update_file(
     if target_entity in ('documents_torah', 'documents_hadracha', 'documents_segal', 'documents_tachkirim'):
         target_entity = 'documents'
 
+    validate_attachment_target(target_entity)
     with LOCK:
         r = record(file_uuid)
         name = save(file) if file else r.get('file_path')
@@ -209,7 +229,7 @@ def update_file(
         try:
             doc_uuid = r.get('uuid') or file_uuid
             if payload:
-                db_update('documents', doc_uuid, payload)
+                db_update('documents', doc_uuid, payload, username=user)
         except Exception:
             if file and name != r.get('file_path'):
                 safe_path(name).unlink(missing_ok=True)

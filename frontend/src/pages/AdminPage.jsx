@@ -35,9 +35,60 @@ const SECTION_OPTIONS = [
   { value: 'contact', label: 'צור קשר' },
 ];
 
+function resolveAccess(profile) {
+  const roles = Array.isArray(profile?.roles) ? profile.roles : [];
+  if (profile?.is_admin === true && roles.includes('admin')) return 'admin';
+  if (profile?.can_edit_content === true && roles.includes('editor')) return 'editor';
+  return roles.includes('read_only') ? 'reader' : 'denied';
+}
+
 export const AdminPage = () => {
+  const [access, setAccess] = useState('checking');
+  const [attempt, setAttempt] = useState(0);
+
+  useEffect(() => {
+    let active = true;
+    api.auth.getFullInfo()
+      .then((profile) => {
+        if (active) setAccess(resolveAccess(profile));
+      })
+      .catch(() => {
+        if (active) setAccess('error');
+      });
+    return () => { active = false; };
+  }, [attempt]);
+
+  if (access === 'checking' || access === 'error' || access === 'denied') {
+    const checking = access === 'checking';
+    return (
+      <section dir="rtl" className="bg-white p-5 rounded-2xl text-center">
+        <p role={checking ? 'status' : 'alert'}>
+          {checking ? 'בודק הרשאות…' : access === 'denied'
+            ? 'לחשבון הזה אין הרשאה לניהול תוכן.'
+            : 'לא ניתן לבדוק את הרשאות החשבון.'}
+        </p>
+        {!checking && (
+          <button
+            type="button"
+            className="mt-3 px-4 py-2 rounded-lg bg-[#0f1c3c] text-white"
+            onClick={() => {
+              setAccess('checking');
+              setAttempt((value) => value + 1);
+            }}
+          >
+            נסה שוב
+          </button>
+        )}
+      </section>
+    );
+  }
+
+  return <ContentPanel isAdmin={access === 'admin'} mayEdit={access !== 'reader'} />;
+};
+
+const ContentPanel = ({ isAdmin, mayEdit }) => {
   const [activeTab, setActiveTab] = useState('management'); // 'management' | 'lookups'
-  const [selectedManagementEntity, setSelectedManagementEntity] = useState('auth');
+  const [selectedManagementEntity, setSelectedManagementEntity] = useState(isAdmin ? 'auth' : 'updates');
   const [selectedLookupEntity, setSelectedLookupEntity] = useState('categories');
 
   const [lookups, setLookups] = useState({
@@ -83,7 +134,7 @@ export const AdminPage = () => {
         docsSegal,
         docsTachkirim,
       ] = await Promise.all([
-        api.crud.list('role').catch(() => []),
+        isAdmin ? api.crud.list('role').catch(() => []) : [],
         api.crud.list('categories').catch(() => []),
         api.crud.list('subjects').catch(() => []),
         api.crud.list('domains').catch(() => []),
@@ -91,7 +142,7 @@ export const AdminPage = () => {
         api.crud.list('reference_types').catch(() => []),
         api.crud.list('units').catch(() => []),
         api.crud.list('documents').catch(() => []),
-        api.crud.list('auth').catch(() => []),
+        isAdmin ? api.crud.list('auth').catch(() => []) : [],
         api.crud.list('links').catch(() => []),
         api.crud.list('updates').catch(() => []),
         api.crud.list('commander_message').catch(() => []),
@@ -151,7 +202,7 @@ export const AdminPage = () => {
     } catch (e) {
       console.error('Failed loading admin lookups', e);
     }
-  }, []);
+  }, [isAdmin]);
 
   useEffect(() => {
     loadAllLookupsAndCounts();
@@ -601,8 +652,8 @@ export const AdminPage = () => {
           { key: 'active', label: 'פעיל', type: 'boolean', defaultValue: true },
         ],
       },
-    ],
-    [lookups]
+    ].filter((config) => isAdmin || config.entity !== 'auth'),
+    [lookups, isAdmin]
   );
 
   const lookupConfigs = useMemo(
@@ -711,7 +762,8 @@ export const AdminPage = () => {
             <span>ניהול ומנהלן</span>
           </h2>
           <p className="text-sm text-slate-500 mt-1">
-            ניהול תוכן, הרשאות, הודעות, מסמכים וטבלאות ערכים מרכזיות בפורטל
+            {isAdmin ? 'ניהול תוכן, הרשאות, הודעות, מסמכים וטבלאות ערכים מרכזיות בפורטל'
+              : mayEdit ? 'ניהול תוכן, הודעות, מסמכים וטבלאות ערכים בפורטל' : 'צפייה בתוכן הפורטל בלבד'}
           </p>
         </div>
 
@@ -785,6 +837,9 @@ export const AdminPage = () => {
         subtitle={activeConfig.subtitle}
         icon={activeConfig.icon}
         columns={activeConfig.columns}
+        canAdd={mayEdit}
+        canEdit={mayEdit}
+        canDelete={isAdmin}
         onItemChanged={loadAllLookupsAndCounts}
       />
     </section>

@@ -1,7 +1,10 @@
 from fastapi import APIRouter, HTTPException, Request
 from src.db.database import get_db_connection
 from src.services.auth import verify_permission, current_username
-from src.config import TABLES
+from src.config import TABLES, IIS_MODE
+from contextlib import contextmanager
+from uuid import UUID
+from urllib.parse import urlsplit
 
 router = APIRouter(prefix='/api/crud', tags=['Table CRUD'])
 
@@ -33,6 +36,29 @@ def get_table_columns(conn, table_name: str, write: bool = False):
     return cols
 
 
+# Limit relationship replacement to these actual junction columns.
+RELATIONS = {
+    'document_domain': ('document_uuid', 'domain_uuid'),
+    'document_subject': ('document_uuid', 'subject_uuid'),
+    'reference_domain': ('reference_uuid', 'domain_uuid'),
+    'reference_subject': ('reference_uuid', 'subject_uuid'),
+    'system_version_subject': ('system_version_subject_uuid', 'subject_uuid'),
+    'system_version_document': ('system_version_subject_uuid', 'document_uuid'),
+}
+
+
+@contextmanager
+def content_transaction():
+    with get_db_connection() as conn:
+        conn.execute('BEGIN TRANSACTION')
+        try:
+            yield conn
+            conn.execute('COMMIT')
+        except Exception:
+            conn.execute('ROLLBACK')
+            raise
+
+
 def insert_junction(conn, rel_table, parent_col, parent_id, child_col, child_ids):
     """Insert many-to-many junction table records."""
     if rel_table not in TABLES:
@@ -48,8 +74,15 @@ def insert_junction(conn, rel_table, parent_col, parent_id, child_col, child_ids
 
 def sync_junction(conn, rel_table, parent_col, parent_id, child_col, child_ids):
     """Synchronize many-to-many junction table records."""
-    if rel_table not in TABLES:
-        return
+    if RELATIONS.get(rel_table) != (parent_col, child_col):
+        raise HTTPException(400, 'Unsupported relation')
+    if not isinstance(child_ids, list):
+        raise HTTPException(400, 'Invalid relationship list')
+    try:
+        parent_id = str(UUID(str(parent_id)))
+        child_ids = list(dict.fromkeys(str(UUID(str(v))) for v in child_ids))
+    except ValueError:
+        raise HTTPException(400, 'Invalid relationship identifier') from None
     conn.execute(f'delete from {quote(rel_table)} where {quote(parent_col)} = ?', [parent_id])
     insert_junction(conn, rel_table, parent_col, parent_id, child_col, child_ids)
 
@@ -88,6 +121,20 @@ def prepare_write_payload(table_name: str, cols: set, payload: dict, username: s
         elif k == 'order' and 'order_' in cols and 'order_' not in payload:
             clean['order_'] = v
 
+    if IIS_MODE:
+        if username and real_table in ('updates', 'documents'):
+            clean['username'] = username
+        for field in ('link', 'link_url', 'file_path'):
+            value = clean.get(field)
+            if value:
+                if not isinstance(value, str) or any(ord(c) < 32 for c in value):
+                    raise HTTPException(400, 'Invalid link')
+                try:
+                    parsed = urlsplit(value.strip())
+                except ValueError:
+                    raise HTTPException(400, 'Invalid link') from None
+                if parsed.scheme not in ('', 'http', 'https', 'mailto', 'tel'):
+                    raise HTTPException(400, 'Unsupported link type')
     # Table-specific requirements and column syncing
     if real_table == 'documents':
         sec = payload.get('section_key') or DOCUMENT_VIRTUAL_TABLES.get(table_name) or 'torah'
@@ -315,7 +362,7 @@ def db_create(table_name: str, payload: dict, username: str = None):
     if table_name in DOCUMENT_VIRTUAL_TABLES:
         p['section_key'] = DOCUMENT_VIRTUAL_TABLES[table_name]
 
-    with get_db_connection() as conn:
+    with content_transaction() as conn:
         write_cols = get_table_columns(conn, real_table, write=True)
         relations = extract_relations(real_table, p)
         clean_payload = prepare_write_payload(table_name, write_cols, p, username=username)
@@ -342,7 +389,7 @@ def db_update(table_name: str, record_uuid: str, payload: dict, username: str = 
     if table_name in DOCUMENT_VIRTUAL_TABLES:
         p['section_key'] = DOCUMENT_VIRTUAL_TABLES[table_name]
 
-    with get_db_connection() as conn:
+    with content_transaction() as conn:
         write_cols = get_table_columns(conn, real_table, write=True)
         # Verify record exists
         exists = conn.execute(
@@ -409,8 +456,10 @@ def sync_relation_records(table_name: str, payload: dict, request: Request):
     target_uuids = payload.get('targetUuids', [])
     if not parent_key or not parent_uuid or not target_key:
         raise HTTPException(400, 'Missing sync parameters')
-    with get_db_connection() as conn:
-        sync_junction(conn, real_table, parent_key, parent_uuid, target_key, target_uuids or [])
+    if 'targetUuids' not in payload:
+        raise HTTPException(400, 'Missing relationship list')
+    with content_transaction() as conn:
+        sync_junction(conn, real_table, parent_key, parent_uuid, target_key, target_uuids)
     return {'status': 'synced'}
 
 

@@ -17,27 +17,97 @@ ACCOUNT_FORMAT = re.compile(r"([^\\/@\x00-\x20\x7f]+)\\([^\\/@\x00-\x1f\x7f]+)")
 DOMAIN = os.getenv("IIS_AUTH_DOMAIN", "").strip()
 SECRET = os.getenv("IIS_PROXY_SECRET", "")
 
-DIRECTORY_SCRIPT = """
+DIRECTORY_SCRIPT = r"""
 $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
 Add-Type -AssemblyName System.DirectoryServices
-$account = [Security.Principal.NTAccount]::new($env:PORTAL_DIRECTORY_ACCOUNT)
-$sid = $account.Translate([Security.Principal.SecurityIdentifier]).Value
-$flags = [System.DirectoryServices.AuthenticationTypes]'Secure, Signing, Sealing'
-$entry = [System.DirectoryServices.DirectoryEntry]::new(('LDAP://<SID=' + $sid + '>'), $null, $null, $flags)
-try {
-    $entry.RefreshCache(@('displayName', 'mail', 'department', 'title', 'telephoneNumber', 'memberOf'))
-    [ordered]@{
-        full_name = [string]$entry.Properties['displayName'].Value
-        email = [string]$entry.Properties['mail'].Value
-        department = [string]$entry.Properties['department'].Value
-        job_title = [string]$entry.Properties['title'].Value
-        phone = [string]$entry.Properties['telephoneNumber'].Value
-        groups = @($entry.Properties['memberOf'] | ForEach-Object { [string]$_ })
-    } | ConvertTo-Json -Compress
-} finally {
-    $entry.Dispose()
+function Get-MashaanetProfile {
+ param([Security.Principal.SecurityIdentifier]$ExpectedSid,[string]$ExpectedName,[hashtable]$Status)
+ $flags = [DirectoryServices.AuthenticationTypes]::Secure -bor [DirectoryServices.AuthenticationTypes]::Signing -bor [DirectoryServices.AuthenticationTypes]::Sealing
+ $basic=[string[]]@('displayName','mail','department','title','telephoneNumber')
+ $attrs=[string[]]@('sAMAccountName','objectClass','objectSid','memberOf')
+ $entry=$null
+ $rootDse=$null
+ $searchRoot=$null
+ $search=$null
+ $Status.Route='direct SID'
+ try {
+  try {
+   # Same parameterless construction and Windows credentials as the earlier working test.
+   $Status.Step='signed SID profile'
+   $entry=New-Object DirectoryServices.DirectoryEntry
+   $entry.psbase.Path='LDAP://<SID='+$ExpectedSid.Value+'>'
+   $entry.psbase.AuthenticationType=$flags
+   $entry.psbase.RefreshCache($basic)
+   $Status.Step='signed SID identity and membership'
+   $entry.psbase.RefreshCache([string[]]($attrs+$basic))
+   $props=$entry.psbase.Properties
+  } catch {
+   $cause=$_.Exception.GetBaseException()
+   $Status.First=('{0} | {1} | HRESULT {2:X8}' -f $Status.Step,$cause.GetType().Name,$cause.HResult)
+   if ($cause -isnot [Runtime.InteropServices.COMException]) {throw}
+   # A provider error can prevent a direct SID bind. Restrict the alternate
+   # query to this exact binary SID in the current domain. No text from the
+   # request is interpolated into the LDAP filter. No referrals are followed.
+   $Status.Route='exact SID filter'
+   $Status.Step='signed RootDSE'
+   $rootDse=New-Object DirectoryServices.DirectoryEntry
+   $rootDse.psbase.Path='LDAP://RootDSE'
+   $rootDse.psbase.AuthenticationType=$flags
+   $rootDse.psbase.RefreshCache([string[]]@('defaultNamingContext'))
+   $nc=[string]$rootDse.psbase.Properties['defaultNamingContext'].Value
+   if ($nc -notmatch '^DC=[^/\\]+$') {throw 'No domain naming context.'}
+   $Status.Step='signed exact SID lookup'
+   $searchRoot=New-Object DirectoryServices.DirectoryEntry
+   $searchRoot.psbase.Path='LDAP://'+$nc
+   $searchRoot.psbase.AuthenticationType=$flags
+   $bytes=[byte[]]::new($ExpectedSid.BinaryLength)
+   $ExpectedSid.GetBinaryForm($bytes,0)
+   $encodedSid=($bytes | ForEach-Object { '\{0:X2}' -f $_ }) -join ''
+   $search=[DirectoryServices.DirectorySearcher]::new($searchRoot)
+   $search.Filter='(&(objectCategory=person)(objectClass=user)(objectSid='+$encodedSid+'))'
+   $search.ReferralChasing=[DirectoryServices.ReferralChasingOption]::None
+   $search.SizeLimit=1
+   $search.ClientTimeout=[TimeSpan]::FromSeconds(6)
+   $search.ServerTimeLimit=[TimeSpan]::FromSeconds(5)
+   $search.PropertiesToLoad.AddRange([string[]]($attrs+$basic))
+   $result=$search.FindOne()
+   $Status.Step='exact SID result'
+   if ($null -eq $result) {throw 'No matching account in this domain.'}
+   $props=$result.Properties
+  }
+  $Status.Step='account verification'
+  if ($props['objectSid'].Count -ne 1 -or $props['sAMAccountName'].Count -ne 1) {throw 'Identity attributes missing.'}
+  $actualSid=[Security.Principal.SecurityIdentifier]::new([byte[]]$props['objectSid'][0],0)
+  if ($actualSid.Value -ne $ExpectedSid.Value -or
+      ![string]::Equals([string]$props['sAMAccountName'][0],$ExpectedName,[StringComparison]::OrdinalIgnoreCase) -or
+      $props['objectClass'] -notcontains 'user' -or $props['objectClass'] -contains 'computer') {
+   throw 'Account mismatch.'
+  }
+  $Status.Step='profile fields'
+  $outputMap=[ordered]@{}
+  $fields=[ordered]@{full_name='displayName';email='mail';department='department';job_title='title';phone='telephoneNumber'}
+  foreach ($field in $fields.Keys) {
+   $values=$props[$fields[$field]]
+   $outputMap[$field]=''
+   if ($values.Count -gt 0) {$outputMap[$field]=[string]$values[0]}
+  }
+  $outputMap['groups']=@($props['memberOf'] | ForEach-Object {if ($_){[string]$_}})
+  return $outputMap
+ } finally {
+  if ($null -ne $search) {$search.Dispose()}
+  if ($null -ne $searchRoot) {$searchRoot.psbase.Dispose()}
+  if ($null -ne $rootDse) {$rootDse.psbase.Dispose()}
+  if ($null -ne $entry) {$entry.psbase.Dispose()}
+ }
 }
+$account = [Security.Principal.NTAccount]::new($env:PORTAL_DIRECTORY_ACCOUNT)
+$sid = $account.Translate([Security.Principal.SecurityIdentifier])
+if ($sid.Value -notmatch '^S-1-5-21-' -or !$sid.IsAccountSid()) { throw 'Expected domain identity.' }
+$username = ($env:PORTAL_DIRECTORY_ACCOUNT -split '\\',2)[1]
+$state = @{}
+$details = Get-MashaanetProfile $sid $username $state
+$details | ConvertTo-Json -Depth 4 -Compress
 """
 
 

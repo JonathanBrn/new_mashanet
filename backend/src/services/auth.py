@@ -20,7 +20,12 @@ def current_username(request: Request):
     Production should use IIS with Windows Authentication.
     """
     if IIS_MODE:
-        return request.state.iis_account[1]
+        account = getattr(request.state, 'iis_account', None)
+        if not account or not iis_identity.DOMAIN or not account[1]:
+            raise HTTPException(401, 'Windows user not identified by IIS')
+        if account[0].casefold() != (iis_identity.DOMAIN + '\\' + account[1]).casefold():
+            raise HTTPException(403, 'Windows domain not allowed')
+        return account[1]
 
     # In development mode with DEV_USERNAME, trust all requests
     # This allows Docker frontend to communicate with backend
@@ -46,16 +51,35 @@ def current_username(request: Request):
     return username.split('\\')[-1]
 
 
+# Mashaanet 2.3 - application-level editing for authenticated domain users.
+# Enumerate content explicitly. New resources stay private until reviewed.
+CONTENT_RESOURCES = frozenset({
+    'links', 'categories', 'subjects', 'updates', 'contact', 'commander_message',
+    'domains', 'document_types', 'documents', 'document_subject', 'document_domain',
+    'reference_types', 'references', 'reference_subject', 'reference_domain',
+    'system_versions', 'system_version_subject', 'system_version_document',
+    'units', 'assessments', 'reviews', 'league_scores', 'segal_dashboards',
+    'gallery_subjects', 'gallery_images', 'moreshet_articles',
+})
+
+
 def roles_for(username: str):
     """Get roles for a username from the database."""
     bare_username = username.split('\\')[-1].split('@')[0]
     with get_db_connection() as conn:
-        return [r[0] for r in conn.execute(
+        assigned = [r[0] for r in conn.execute(
             'select distinct r.role from auth a join role r on a.role_uuid=r.uuid '
             'where (lower(a.username)=lower(?) or lower(a.username)=lower(?)) '
             'and a.deleted_at is null and r.deleted_at is null',
             [username, bare_username]
         ).fetchall()]
+    if IIS_MODE:
+        # Effective role only. Do not create users, change stored roles, or grant
+        # permissions in Windows. Returning a single role avoids ambiguous UI flags.
+        if not username or not username.strip() or not iis_identity.DOMAIN:
+            return []
+        return ['admin'] if 'admin' in assigned else ['editor']
+    return assigned
 
 
 def verify_permission(username: str, action: str, resource: str):
@@ -63,6 +87,13 @@ def verify_permission(username: str, action: str, resource: str):
     roles = roles_for(username)
     if 'admin' in roles:
         return True
+    if IIS_MODE and 'editor' in roles:
+        if action == 'get' and resource in ('screen', 'search'):
+            return True
+        if resource in CONTENT_RESOURCES and action in ('get', 'post', 'patch'):
+            return True
+        if resource == 'documents' and action in ('get_file', 'post_file', 'patch_file'):
+            return True
     if 'read_only' in roles and action in ('get', 'get_file') and resource not in ('auth', 'role', 'visits'):
         return True
     raise HTTPException(403, 'Permission denied')
@@ -139,6 +170,7 @@ def get_user_full_info(request: Request):
         'roles': user_roles,
         'is_admin': 'admin' in user_roles,
         'is_read_only': 'read_only' in user_roles,
+        'can_edit_content': bool({'admin', 'editor'}.intersection(user_roles)),
         'ad_details': ad_details,
         'dev_mode': bool(DEV_USERNAME)
     }

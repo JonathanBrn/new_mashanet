@@ -114,6 +114,26 @@ def get_frontend_directory():
 # Mount static asset directories
 frontend_path = get_static_files_path()
 if frontend_path:
+    # Only the five named lab image URLs can fall back to a verified PNG.
+    # No new route is created for an image present in the staged application.
+    if IIS_MODE:
+        def lab_image_response(png):
+            async def respond():
+                return FileResponse(png, media_type='image/png', headers={'Cache-Control': 'no-store'})
+            return respond
+
+        lab_images = {
+            'assets/aistudio/WhatsApp_Image_2026-11-16_at_15.19.03_93405ffd.jpeg': 'img/hr-corps-outline.png',
+            'assets/aistudio/WhatsApp_Image_2026-11-19_at_20.28.55_4dbbca73.jpeg': 'img/hr-corps-outline.png',
+            'assets/moreshet_lead_archive_1795068102674-DMqWmpNb.jpg': 'img/hr-corps-outline.png',
+            'assets/moreshet_vintage_ledger_1795068101414-CqDyAIRF.jpg': 'img/hr-corps-outline.png',
+            'img/hr-corps-seal-v4.jpg': 'img/hr-corps-logo.png',
+        }
+        for image, replacement in lab_images.items():
+            if not (frontend_path / image).is_file():
+                app.add_api_route('/' + image, lab_image_response(frontend_path / replacement),
+                                  methods=['GET', 'HEAD'], include_in_schema=False)
+
     for folder in ('assets', 'css', 'fonts', 'img'):
         folder_path = frontend_path / folder
         if folder_path.is_dir():
